@@ -34,3 +34,12 @@ DEFINE INTERACTION play_a_sound (
   ROLE navigate,
   ACTOR person
 )
+
+// A picture is enlarged: it is shown as large as the screen allows, with its caption. A press anywhere, the Close button
+// or the Escape key brings the page back as it was.
+DEFINE INTERACTION enlarge_a_picture (
+  SATISFIES [SELECT],
+  ALWAYS_REACHABLE [UNDO],
+  ROLE navigate,
+  ACTOR person
+)

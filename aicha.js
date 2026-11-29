@@ -1,4 +1,5 @@
-// aicha.js: the menu on a narrow screen, sections that rise as they are reached, and the two recorded benches.
+// aicha.js: the menu on a narrow screen, sections that rise as they are reached, the two recorded benches, the voice,
+// and the pictures that enlarge.
 // Nothing here asks anything of a machine: every answer shown was given by the program when the site was built.
 (function () {
   var burger = document.querySelector(".burger"), menu = document.querySelector(".menu");
@@ -94,4 +95,27 @@
       });
     });
   });
+
+  // ---- a picture, enlarged: a press shows it as large as the screen allows, with its caption; a press, or Escape, closes it.
+  // With no script the link opens the picture itself.
+  var zooms = document.querySelectorAll("a.zoom");
+  if (zooms.length && window.HTMLDialogElement) {
+    var light = document.createElement("dialog");
+    light.className = "lightbox";
+    light.setAttribute("aria-label", "The picture, enlarged");
+    light.innerHTML = '<img alt=""><p></p><button class="shut" type="button">Close</button>';
+    document.body.appendChild(light);
+    var big = light.querySelector("img"), words = light.querySelector("p");
+    light.addEventListener("click", function () { light.close(); });
+    zooms.forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var small = a.querySelector("img"), figure = a.closest("figure"), caption = figure && figure.querySelector("figcaption");
+        big.src = a.getAttribute("href");
+        big.alt = small ? small.alt : "";
+        words.textContent = caption ? caption.textContent : "";
+        light.showModal();
+      });
+    });
+  }
 })();
