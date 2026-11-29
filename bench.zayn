@@ -25,3 +25,12 @@ DEFINE INTERACTION pick_an_ending (
   ROLE navigate,
   ACTOR person
 )
+
+// A sound of a voice card is played: what the person said, or what the agent answered aloud. Pressing again stops it,
+// and the two sounds of a card can be played one after the other.
+DEFINE INTERACTION play_a_sound (
+  SATISFIES [SELECT],
+  ALWAYS_REACHABLE [UNDO],
+  ROLE navigate,
+  ACTOR person
+)

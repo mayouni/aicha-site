@@ -216,6 +216,22 @@ td.num { font: 600 16px/1.4 var(--mono); white-space: nowrap; }
 .exit { font: 400 14.5px/1 var(--mono); color: var(--ink2); }
 .recorded { font: 400 15px/1.5 var(--mono); color: var(--ink2); margin-top: 18px; }
 
+/* the voice: two turns, each with a button that plays its sound */
+.voices { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 30px; margin: 10px 0 22px; }
+.voice { border: var(--edge); box-shadow: var(--drop); background: var(--paper); color: var(--ink); }
+.voice .turn { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 18px; padding: 20px 22px; border-bottom: 1px solid var(--rule); }
+.voice .turn.her { background: var(--cream); }
+.voice b { display: block; font: 600 13px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--terra-d); margin-bottom: 10px; }
+.voice .t { font-size: 20.5px; line-height: 1.4; }
+.voice .where { font: 400 14px/1.5 var(--mono); color: var(--ink2); margin-top: 8px; }
+.play { width: 56px; height: 56px; border-radius: 50%; border: var(--edge); background: var(--terra); box-shadow: 3px 3px 0 var(--ink); cursor: pointer; position: relative; padding: 0; }
+.turn.you .play { background: var(--teal); }
+.play::after { content: ""; position: absolute; left: 21px; top: 15px; border-left: 17px solid #fff; border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+.play.on { background: var(--ink); }
+.play.on::after { left: 17px; top: 16px; width: 6px; height: 20px; border: 0; border-left: 6px solid #fff; border-right: 6px solid #fff; }
+.voice .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; padding: 16px 22px; }
+.voice .foot span { font: 400 14px/1.4 var(--mono); color: var(--ink2); }
+.voice audio { display: none; }
 /* nothing before the yes */
 .yes { border: 2px solid var(--ochre); background: #0a0b1c; padding: 18px; font: 400 15px/1.65 var(--mono); box-shadow: 8px 8px 0 var(--ochre); }
 .yes .t { display: block; margin-bottom: 6px; }

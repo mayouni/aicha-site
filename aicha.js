@@ -64,6 +64,26 @@
     show(0);
   }
 
+  // ---- the voice: a reader presses and hears what the person says, then what the agent answers aloud
+  var sounds = document.querySelectorAll(".voice audio"), buttons = document.querySelectorAll(".voice .play");
+  var hush = function () {
+    sounds.forEach(function (a) { a.pause(); a.currentTime = 0; a.onended = null; });
+    buttons.forEach(function (p) { p.classList.remove("on"); });
+  };
+  document.querySelectorAll(".voice").forEach(function (v) {
+    var clips = v.querySelectorAll("audio"), plays = v.querySelectorAll(".play"), both = v.querySelector(".both");
+    var play = function (i, then) {
+      hush();
+      plays[i].classList.add("on");
+      clips[i].onended = function () { plays[i].classList.remove("on"); if (then) { then(); } };
+      clips[i].play();
+    };
+    plays.forEach(function (p, i) {
+      p.addEventListener("click", function () { if (p.classList.contains("on")) { hush(); } else { play(i); } });
+    });
+    if (both) { both.addEventListener("click", function () { play(0, function () { setTimeout(function () { play(1); }, 350); }); }); }
+  });
+
   // ---- the yes: two recorded endings of one conversation
   document.querySelectorAll(".yes").forEach(function (y) {
     var buttons = y.querySelectorAll(".pick button");
