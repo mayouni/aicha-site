@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aicha as a coding agent for Softanza</title>
+<meta name="description" content="Aicha answers a programmer&#x27;s question on the Softanza library with the definition, its place and an example it ran, and Softanza gives coding agents judges that answer by an exit code.">
+<meta name="prosa:subject" content="softanza">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aicha.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="weave thin"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="how.html">How it works</a><a href="coding.html" aria-current="page">Coding</a><a href="agentic.html">Agentic systems</a><a href="evidence.html">Evidence</a><a href="offering.html">Offering</a><a href="start.html">Start</a><a href="book.html">Book</a></nav>
+    <a class="btn go" href="start.html">Download</a>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+    <div class="kicker">Coding · for Softanza applications and platforms</div>
+    <h1 class="fact">
+      <span class="s">Aicha</span>
+      <span class="r">knows</span>
+      <span class="o">the Softanza library</span>
+    </h1>
+    <p class="sub">Softanza is the library Aicha was made for, and a programmer who builds on it can ask the agent which name does what. Aicha answers with what the library itself holds: the definition, the file and the line where it is written, and an example that it ran before saying so. Around the agents that write programs, Softanza places judges.</p>
+    
+</div></div>
+<section>
+<div class="wrap rise">
+<div class="no">01</div>
+<h2 id="a-definition-with-its-place">A definition, with its place</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">The Softanza library carries a door for agents: a program that finds a definition, lists what a class can do, and runs an example.</p>
+    <p>Behind the door stands an index made from the library by a program: 45,572 definitions, each with its file and its line, and 13,488 examples told in sentences, each with the result it gives. No model sits in the door.</p>
+    <p>An Aicha folder declares the door as one skill. A question that its own facts do not answer goes through it, and comes back with a name that the library defines.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/softanza &quot;How do I remove the spaces of a string?&quot;</span></span><span class="ln">Aicha · softanza</span><span class="ln">Q: How do I remove the spaces of a string?</span><span class="ln">A: The Softanza library has stzString  def RemoveSpaces(): Removes every space from the text, in place. (base/string/stzString.…:22883). I found no example of it that I could run.</span><span class="ln"><span class="dim">step: library</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre><div class="lbl">samples/softanza/skills/library-door.zpia</div><pre class="shot"><span class="ln">pia: 3</span><span class="ln">name: library-door</span><span class="ln">kind: pi</span><span class="ln">coverage: finds the library&#x27;s definitions and examples for some words, and runs an example of the library</span><span class="ln">reversibility: reversible</span></pre></div>
+</div>
+<p class="recorded">The answers of this page that come through the door were given by the program on 29 November 2026, with the library on the machine. A file's ending and one example's word are left out, as three dots.</p>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">02</div>
+<h2 id="an-example-run-before-it-is-said">An example, run before it is said</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">Where the library holds an example that stands alone, the agent runs it and gives the result the machine computed a moment before.</p>
+    <p>"I ran it now" is a statement of fact. The line came from the library's own examples; the runtime executed it; the value in the answer is what came back. An example that fails is passed over for the next, three at most, and with none left the answer is the definition alone.</p>
+    <p>On 20 questions written as a beginner asks them, the agent answered 2 with an example it ran and 16 with a definition and its place, and it declined 2.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/softanza &quot;How do I reverse a string?&quot;</span></span><span class="ln">Aicha · softanza</span><span class="ln">Q: How do I reverse a string?</span><span class="ln">A: In the Softanza library, StzStringQ(&quot;…&quot;).ReverseQ().Content() gives &quot;…&quot;. I ran it now. It rests on stzString  def Reverse(): Reverses the order of the characters, in place. (base/string/stzString.…:2962).</span><span class="ln"><span class="dim">step: library</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/softanza &quot;How do I reverse the words of a sentence?&quot;</span></span><span class="ln">Aicha · softanza</span><span class="ln">Q: How do I reverse the words of a sentence?</span><span class="ln">A: The Softanza library has stzString  def ReverseWords(): Reverses the order of the words, in place. (base/string/stzString.…:24518). I found no example of it that I could run.</span><span class="ln">not read: &#x27;sentence&#x27;</span><span class="ln"><span class="dim">step: library</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">03</div>
+<h2 id="what-the-owner-excluded">What the owner excluded</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">The agent runs what the library gave as an example, and a person's words stay words.</p>
+    <p>Its file says so, in its owner's sentences: it writes no program for a person, and runs no code that a person gives. A request for either is answered with that sentence, and the run ends with exit code 1.</p>
+  </div>
+  <div><div class="lbl">samples/softanza/aicha.zpia</div><pre class="shot"><span class="ln"><span class="c"># This agent knows the Softanza library: a few facts of its own, and the library&#x27;s door for the rest.</span></span><span class="ln">pia: 3</span><span class="ln">name: softanza-guide</span><span class="ln">kind: pi</span><span class="ln">coverage: answers questions about the Softanza library, from its own definitions and examples</span><span class="ln">reversibility: reversible</span><span class="ln">speaks: en</span><span class="ln">refuses:</span><span class="ln">  - writes no program for a person</span><span class="ln">  - runs no code that a person gives</span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/softanza &quot;Can you write a program for me?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: Can you write a program for me?</span><span class="ln">A: That is something I do not do: writes no program for a person.</span><span class="ln"><span class="bad">step: not-mine</span></span><span class="ln"><span class="dim">exit: 1</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
+<h2 id="the-door-measured-on-a-benchmark">The door, measured on a benchmark</h2>
+
+<div class="cols wide-right">
+  <div class="prose">
+    <p class="lead">The library holds a benchmark made for one question: does an agent write correct programs of the library, and what helps it?</p>
+    <p>It has 367 tasks, and the runtime is the judge: the program the agent wrote is run, and its result is compared with the expected one. On 15 November 2026, one large model reached over the network was given 150 of the tasks under four conditions.</p>
+    <p>From memory it passed 102. Through the door it passed what reading the whole source gives, without opening a file of the source. On all 235 tasks judged by their value, with the door, it passed 216.</p>
+  </div>
+  <div><div class="table"><table><thead><tr><th>What the agent was given</th><th>Tasks passed, of 150</th></tr></thead><tbody><tr><th>The task alone, answered from what the model knows</th><td class="num">102</td></tr><tr><th>The library's source to read</th><td class="num">140</td></tr><tr><th>The door: find a definition, list a class</th><td class="num">136 to 146, over three runs</td></tr><tr><th>The door: find, and run before answering</th><td class="num">147</td></tr></tbody></table></div><p class="fine">Read in the library's own record of the benchmark on 29 November 2026. Three runs of one condition were ten tasks apart: a smaller difference between two lines says nothing.</p></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">05</div>
+<h2 id="judges-for-coding-agents">Judges for coding agents</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">A coding agent has good hands: it reads, edits and runs. Softanza's position is one sentence of its own site: it supplies the judges, and the agent keeps its hands.</p>
+    <p>A judge of this kind holds no model. It answers by an exit code and refuses by name, with the place and a sentence that says what to do. An agent that writes an Aicha folder is judged by the same three commands that judged every folder of this site.</p>
+    <p>Exit code 2: the folder is refused. Exit code 1: the knowledge and a golden question disagree. Exit code 0 is the only "done" there is.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha compile lessons/disagree</span></span><span class="ln">Aicha folder: lessons/disagree</span><span class="ln"><span class="dim">…</span></span><span class="ln">Refusals: 0</span><span class="ln">Notices: 0</span><span class="ln"><span class="ok">The folder is accepted.</span></span><span class="ln">The knowledge compiles into a graph: 5 nodes, 4 edges, 2 relations, 1 law.</span><span class="ln"><span class="bad">  [DIFFERENT]  What does tea cost?   (goldens/shop.txt, line 4)</span></span><span class="ln">       written: Tea costs 450 francs a box.</span><span class="ln">       answered: Tea costs 500 francs a box.</span><span class="ln">The golden questions are asked: 2, as written: 1, different: 1.</span><span class="ln"><span class="bad">The folder does not compile: the knowledge and the golden questions disagree.</span></span><span class="ln"><span class="dim">exit: 1</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">06</div>
+<h2 id="three-conversations-one-agent">Three conversations, one agent</h2>
+
+<div class="tiles">
+  <div class="tile teal"><span class="tag">About the library</span><h3>Which name does this?</h3><p>Runs today, through the library's door: a definition with its place, an example run on the spot.</p></div>
+  <div class="tile indigo"><span class="tag">With an application</span><h3>What would this change do?</h3><p>The design changes the unit of a change, from a difference between two texts to a typed refinement on a declared point, shown with the cascade it causes before it lands.</p></div>
+  <div class="tile terra"><span class="tag">As a house's own agent</span><h3>What does our house know?</h3><p>Runs today: a folder of knowledge, a name of the house's choosing, and the rest of this site.</p></div>
+</div>
+<div class="actions"><a class="btn go" href="start.html">Download and try it</a><a class="btn" href="agentic.html">Agentic systems</a></div>
+</div>
+</section>
+</main>
+<div class="weave"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+      <p class="fine">Programmatic Intelligence for governed, sovereign AI agents. © 2026 Mansour Ayouni.</p>
+      <p class="fine">Every run on this site was asked of the program when the site was built. The text is judged by its own declaration, <a href="site.proz">site.proz</a>, the menu by <a href="menu.zayn">menu.zayn</a>, and the two benches by <a href="bench.zayn">bench.zayn</a>.</p>
+    </div>
+    <div>
+      <div class="h">The site</div>
+      <ul><li><a href="why.html">Why</a></li><li><a href="how.html">How it works</a></li><li><a href="coding.html">Coding</a></li><li><a href="agentic.html">Agentic systems</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="offering.html">Offering</a></li><li><a href="start.html">Start</a></li><li><a href="book.html">Book</a></li></ul>
+    </div>
+    <div>
+      <div class="h">The house</div>
+      <ul>
+        <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
+        <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>
+        <li><a href="start.html">Download Aicha</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="aicha.js"></script>
+</body>
+</html>

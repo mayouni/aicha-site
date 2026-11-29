@@ -1,0 +1,27 @@
+// bench.zayn: the two benches of the Aicha site's front page, declared in Zayn. Written by hand from aicha.js.
+//   zayn check bench.zayn
+
+DEFINE SCREEN front (
+  SATISFIES [READ, UNDERSTAND],
+  ALWAYS_REACHABLE [EXIT],
+  VISIBLE_STATE [question_shown, step_of_the_answer],
+  ACTOR person
+)
+
+// A recorded question is picked: its answer is shown, and its facts light up in the file and in the graph.
+// Nothing is sent and nothing changes: picking another question shows another recorded answer.
+DEFINE INTERACTION pick_a_question (
+  SATISFIES [SELECT],
+  ALWAYS_REACHABLE [UNDO],
+  ROLE navigate,
+  ACTOR person
+)
+
+// One of the two recorded endings of a conversation is shown: the person said yes, or the person said no.
+// Both were given by the program when the page was built; the other ending stays one press away.
+DEFINE INTERACTION pick_an_ending (
+  SATISFIES [SELECT],
+  ALWAYS_REACHABLE [UNDO],
+  ROLE navigate,
+  ACTOR person
+)

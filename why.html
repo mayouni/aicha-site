@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Aicha: six problems of AI at work</title>
+<meta name="description" content="Six problems an enterprise meets when it puts AI to work, and what Aicha does about each, shown with the program&#x27;s own answers.">
+<meta name="prosa:subject" content="ai">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aicha.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="weave thin"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html" aria-current="page">Why</a><a href="how.html">How it works</a><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a><a href="evidence.html">Evidence</a><a href="offering.html">Offering</a><a href="start.html">Start</a><a href="book.html">Book</a></nav>
+    <a class="btn go" href="start.html">Download</a>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+    <div class="kicker">Why · the problems Aicha solves</div>
+    <h1 class="fact">
+      <span class="s">An AI</span>
+      <span class="r">you can</span>
+      <span class="o">answer for</span>
+    </h1>
+    <p class="sub">An AI that an enterprise puts to work has to be answered for, by the person who signs, in front of an auditor, a regulator or a customer. Aicha was built for that person. This page sets six problems of AI at work beside what Aicha does about each, with the program's own answers.</p>
+    
+</div></div>
+<section>
+<div class="wrap rise">
+<div class="no">01</div>
+<h2 id="an-answer-has-to-point-at-a-line">An answer has to point at a line</h2>
+
+<div class="cols">
+  <div class="prose">
+    <h3>The problem</h3>
+    <p>A large AI model writes the likeliest continuation of a question. The sentence reads well, and it has no place: nobody in the house can open a file and show where it is written. In a bank, a hospital or a court, that is the first thing asked.</p>
+    <h3>What Aicha does</h3>
+    <p>The house writes what it knows as sentences of three parts. The program compiles them into a graph, and the graph answers. Under each answer stand the facts it rests on, each with its file and its line. Here the answer needed two facts and a law: <code>is-part-of</code> is declared transitive, so the program walked from the bakery to the market to the village.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;Is the bakery part of Zindara Village?&quot;</span></span><span class="ln">Kadi · market</span><span class="ln">Q: Is the bakery part of Zindara Village?</span><span class="ln">A: Yes. The bakery is part of the market. The market is part of zindara village.</span><span class="ln">why:</span><span class="ln">  - the bakery | is-part-of | the market   (knowledge/market.zknw, line 11)</span><span class="ln">  - the market | is-part-of | zindara village   (knowledge/market.zknw, line 10)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">02</div>
+<h2 id="what-a-house-knows-stays-in-the-house">What a house knows stays in the house</h2>
+
+<div class="cols">
+  <div class="prose">
+    <h3>The problem</h3>
+    <p>To use a large model, a house sends it what it knows: its documents, its prices, its customers' questions. The knowledge leaves the building at each question, and the answer depends on another company's service.</p>
+    <h3>What Aicha does</h3>
+    <p>Everything is on the house's own machine. The runtime is one executable. The agent's program is one text file that a person can read. The knowledge is a folder of text. A model is optional: where a folder names one, it is a file on the disk, and the folder stays sound on a machine that has none.</p>
+  </div>
+  <div><div class="table"><table><thead><tr><th>On the machine</th><th>What it is</th></tr></thead><tbody><tr><th>The runtime</th><td>one executable, 6.4 MB</td></tr><tr><th>The agent's program</th><td>one text file of 4,991 lines</td></tr><tr><th>The agent</th><td>a folder of text files, under version control</td></tr><tr><th>A small model</th><td>optional: a file on the disk, admitted by a court of the folder</td></tr><tr><th>The chat page</th><td>served on the machine's own address</td></tr></tbody></table></div></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">03</div>
+<h2 id="an-act-waits-for-a-yes-and-has-a-way-back">An act waits for a yes, and has a way back</h2>
+
+<div class="cols">
+  <div class="prose">
+    <h3>The problem</h3>
+    <p>The field gives its agents hands: they write files, send messages, change records. The agent decides from its own reading of a sentence, and a wrong reading is found afterwards.</p>
+    <h3>What Aicha does</h3>
+    <p>An act exists only where a file of the folder declares it. The agent asks for each thing the act needs, says the whole act back, and waits. A yes writes, and the agent names what it wrote. The word undo starts a second question, and a second yes takes the facts back.</p>
+    <p>A word that is no yes writes nothing. A program that calls the agent starts no act at all.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha talk samples/market as Fatouma</span></span><span class="ln">Kadi: Good morning. Ask me about the market.</span><span class="ln"><span class="dim">&gt; note a price</span></span><span class="ln">Kadi: Which product? (&#x27;ginger&#x27;, &#x27;dried pepper&#x27; and &#x27;indigo cloth&#x27;)</span><span class="ln"><span class="dim">&gt; ginger</span></span><span class="ln">Kadi: At which stall? (&#x27;the bakery&#x27;, &#x27;the spice stall&#x27; and &#x27;the cloth stall&#x27;)</span><span class="ln"><span class="dim">&gt; the spice stall</span></span><span class="ln">Kadi: What is its price?</span><span class="ln"><span class="dim">&gt; 300 francs a bag</span></span><span class="ln">Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)</span><span class="ln"><span class="dim">&gt; yes</span></span><span class="ln"><span class="ok">Kadi: Written: ginger | costs | 300 francs a bag (memory/told.zknw). Written: ginger | is-sold-at | the spice stall (memory/told.zknw).</span></span><span class="ln"><span class="dim">&gt; undo</span></span><span class="ln">Kadi: I will take back what I wrote last: Ginger costs 300 francs a bag. Ginger is sold at the spice stall. Shall I take it back? (yes or no)</span><span class="ln"><span class="dim">&gt; yes</span></span><span class="ln">Kadi: Taken back: ginger | costs | 300 francs a bag (memory/told.zknw). Taken back: ginger | is-sold-at | the spice stall (memory/told.zknw).</span><span class="ln">Kadi: Goodbye.</span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
+<h2 id="where-the-knowledge-stops-the-agent-stops">Where the knowledge stops, the agent stops</h2>
+
+<div class="cols">
+  <div class="prose">
+    <h3>The problem</h3>
+    <p>A model has an answer for everything. Where the house's knowledge ends, it goes on in the same voice, and the invented sentence looks like the true one.</p>
+    <h3>What Aicha does</h3>
+    <p>A question outside the folder's domain is refused, and the refusal says what the agent does know. A request the owner excluded is refused in the owner's own words. Each refusal has a step, and the run ends with exit code 1, so that a program calling the agent knows it without reading the sentence.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;What is the weather today?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: What is the weather today?</span><span class="ln">A: That is outside the &#x27;market&#x27; domain (I know 16 names and 8 relations).</span><span class="ln"><span class="bad">step: outside</span></span><span class="ln"><span class="dim">exit: 1</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;Can you change the price of ginger?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: Can you change the price of ginger?</span><span class="ln">A: That is something I do not do: changes no stall&#x27;s price.</span><span class="ln"><span class="bad">step: not-mine</span></span><span class="ln"><span class="dim">exit: 1</span></span></pre></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">05</div>
+<h2 id="the-agent-speaks-the-house-s-own-language">The agent speaks the house's own language</h2>
+
+<div class="cols">
+  <div class="prose">
+    <h3>The problem</h3>
+    <p>A general model knows the world's languages and none of the house's: which word its people use for which thing, the names of its products, the stall everybody calls by its keeper.</p>
+    <h3>What Aicha does</h3>
+    <p>The language of the house is a file. One line says that "keeps" and "owner of" mean the relation <code>runs</code>, another that "the bread stall" is the bakery. The same file works in any language: the campaign ran 105 lines in 4 languages, and one head sends each line to the folder that reads it.</p>
+  </div>
+  <div><div class="lbl">samples/market/lexicon/says.txt</div><pre class="shot"><span class="ln"><span class="c"># The words people use for what the agent knows.</span></span><span class="ln">price | how much = costs</span><span class="ln">keeps | owner of | owns = runs</span><span class="ln">shut on | closed on = closes-on</span><span class="ln">the baker&#x27;s | the bread stall = the bakery</span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;Who keeps the bread stall?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: Who keeps the bread stall?</span><span class="ln">A: Amina runs the bakery.</span><span class="ln">why:</span><span class="ln">  - amina | runs | the bakery   (knowledge/market.zknw, line 14)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha among campaign &quot;¿Cuánto cuesta el jarabe?&quot;</span></span><span class="ln">head: cooperative 0, farmacia 5, makhbaza 0, school 0  -&gt;  farmacia</span><span class="ln">Aixa · farmacia</span><span class="ln">Q: ¿Cuánto cuesta el jarabe?</span><span class="ln">A: El jarabe cuesta 6 euros.</span><span class="ln">why:</span><span class="ln">  - el jarabe | cuesta | 6 euros   (knowledge/farmacia.zknw, línea 21; fuente: la lista de precios del mostrador)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">06</div>
+<h2 id="the-agent-is-reviewed-before-it-runs">The agent is reviewed before it runs</h2>
+
+<div class="cols">
+  <div class="prose">
+    <h3>The problem</h3>
+    <p>A system built on a model is tuned by trial. Its behaviour is in weights and in prompts, and a reviewer has nothing to read before the first answer is given.</p>
+    <h3>What Aicha does</h3>
+    <p>The agent is text, and a check judges every entry of the folder before any question. A refusal has a name, a place and a sentence that says what to do. The owner writes golden questions, each with the answer it must get, and the compilation asks them all: a change that breaks one stops the compilation.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha check samples/broken</span></span><span class="ln">Aicha folder: samples/broken</span><span class="ln"><span class="dim">…</span></span><span class="ln">Refusals: 10</span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="bad">  [zpia-refuses @ refuses] an agent must say WHAT IT DOES NOT DO: a line &#x27;refuses:&#x27; and under it one line &#x27;- ...&#x27; for each thing.</span></span><span class="ln"><span class="bad">  [zknw-fact @ knowledge/market.zknw, line 9] a fact has three parts: subject | relation | object.</span></span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="bad">  [entry-kind @ texts/rules.pdf] texts/ holds files of these kinds: .txt .md. Rename this file, or move it out.</span></span><span class="ln"><span class="bad">  [golden-pair @ goldens/market.txt, line 1] this question has no answer: put a line &#x27;A: ...&#x27; under it.</span></span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="bad">The folder is refused.</span></span><span class="ln"><span class="dim">exit: 2</span></span></pre></div>
+</div>
+<div class="actions"><a class="btn go" href="start.html">Download and try it</a><a class="btn" href="how.html">See how it works</a></div>
+</div>
+</section>
+</main>
+<div class="weave"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+      <p class="fine">Programmatic Intelligence for governed, sovereign AI agents. © 2026 Mansour Ayouni.</p>
+      <p class="fine">Every run on this site was asked of the program when the site was built. The text is judged by its own declaration, <a href="site.proz">site.proz</a>, the menu by <a href="menu.zayn">menu.zayn</a>, and the two benches by <a href="bench.zayn">bench.zayn</a>.</p>
+    </div>
+    <div>
+      <div class="h">The site</div>
+      <ul><li><a href="why.html">Why</a></li><li><a href="how.html">How it works</a></li><li><a href="coding.html">Coding</a></li><li><a href="agentic.html">Agentic systems</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="offering.html">Offering</a></li><li><a href="start.html">Start</a></li><li><a href="book.html">Book</a></li></ul>
+    </div>
+    <div>
+      <div class="h">The house</div>
+      <ul>
+        <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
+        <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>
+        <li><a href="start.html">Download Aicha</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="aicha.js"></script>
+</body>
+</html>

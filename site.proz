@@ -1,0 +1,13 @@
+// site.proz : the declaration of the Aicha site. Each page is judged against the public style of the AYOUNI house,
+// as the Prosa repository carries it (styles/ayouni/ayouni.proz), read here from the sibling folder.
+//   node ../prosa/tools/prosa/cli.js check site.proz
+// A page names its subject term in <meta name="prosa:subject">; the court asks for it in the h1 and in the first sentence.
+
+USE "../prosa/styles/ayouni/ayouni.proz"
+
+DEFINE PIECE site_pages (
+  FILES "*.html",
+  FOLLOWS ayouni_public,
+  FORM page,
+  SUBJECT_FROM front_matter
+)

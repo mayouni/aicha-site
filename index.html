@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aicha: a governed, sovereign AI agent that answers from what you wrote</title>
+<meta name="description" content="Aicha is a governed AI agent made of one small program and one folder of text. It computes each answer from knowledge a house wrote, names the file and the line of every fact, and writes nothing before a person says yes.">
+<meta name="prosa:subject" content="aicha">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aicha.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="weave thin"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-current="page">Aicha <small>a Softanza agent</small></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="how.html">How it works</a><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a><a href="evidence.html">Evidence</a><a href="offering.html">Offering</a><a href="start.html">Start</a><a href="book.html">Book</a></nav>
+    <a class="btn go" href="start.html">Download</a>
+  </div>
+</header>
+<main id="main">
+<div class="hero"><div class="wrap">
+  <div class="words">
+    <div class="kicker">Programmatic Intelligence · governed · sovereign</div>
+    <h1 class="fact">
+      <span class="s">Aicha</span>
+      <span class="r">answers from</span>
+      <span class="o">what you wrote</span>
+    </h1>
+    <p class="sub">Aicha is a governed AI agent made of one small program and one folder of text. A house writes what it knows as sentences of three parts. The program compiles them into a graph and computes each answer, with the file and the line of every fact. Where the knowledge stops, the agent says so. It writes nothing before a person says yes, and all of it runs on the house's own machine.</p>
+    <div class="actions"><a class="btn go" href="start.html">Download for Windows <small>1.8 MB</small></a><a class="btn" href="book.html">Read the book</a></div><div class="under">One executable of 6.4 MB · one folder of text · your own machine</div>
+  </div>
+  <figure><img src="img/aicha.webp" width="1005" height="1100" alt="The figure of Aicha: a woman in a headwrap of woven cloth, with beads, looking up and smiling."><div class="card"><div class="q">Q&nbsp; Is the bakery part of Zindara Village?</div><div class="a">Yes. The bakery is part of the market. The market is part of zindara village.</div><div class="w">the bakery | is-part-of | the market <b>market.zknw, line 11</b><br>the market | is-part-of | zindara village <b>market.zknw, line 10</b></div><div class="st">step: knowledge · exit: 0 · asked of the program on 29 November 2026</div></div></figure>
+</div></div>
+<section>
+<div class="wrap rise">
+<div class="no">01</div>
+<h2 id="ask-the-market-and-watch-the-proof">Ask the market, and watch the proof</h2>
+
+<p class="lead">This is the sample folder of the download: an invented village market. On the left, what its owner wrote. In the middle, the graph the program compiled from it. Pick a question on the right: the answer comes with the facts it rests on, and the same facts light up in the file and in the graph.</p>
+<div class="bench" data-file="knowledge/market.zknw">
+  <div class="pane-file"><div class="head"><span>knowledge/market.zknw</span><span>written</span></div><div class="file"><span class="l" data-n="1"><i>1</i><span><span class="k">knowledge &quot;market&quot;</span></span></span><span class="l" data-n="2"><i>2</i><span></span></span><span class="l" data-n="3"><i>3</i><span><span class="k">ontology</span></span></span><span class="l" data-n="4"><i>4</i><span>    is-part-of | transitive</span></span><span class="l" data-n="5"><i>5</i><span>    is-next-to | symmetric</span></span><span class="l" data-n="6"><i>6</i><span>    opens-at | unique</span></span><span class="l" data-n="7"><i>7</i><span>    costs | unique</span></span><span class="l" data-n="8"><i>8</i><span></span></span><span class="l" data-n="9"><i>9</i><span><span class="k">facts</span></span></span><span class="l" data-n="10"><i>10</i><span>    the market | is-part-of | zindara village</span></span><span class="l" data-n="11"><i>11</i><span>    the bakery | is-part-of | the market</span></span><span class="l" data-n="12"><i>12</i><span>    the spice stall | is-part-of | the market</span></span><span class="l" data-n="13"><i>13</i><span>    the cloth stall | is-part-of | the market</span></span><span class="l" data-n="14"><i>14</i><span>    amina | runs | the bakery</span></span><span class="l" data-n="15"><i>15</i><span>    fatouma | runs | the spice stall</span></span><span class="l" data-n="16"><i>16</i><span>    idrissa | runs | the cloth stall</span></span><span class="l" data-n="17"><i>17</i><span>    the spice stall | sells | ginger</span></span><span class="l" data-n="18"><i>18</i><span>    the spice stall | sells | dried pepper</span></span><span class="l" data-n="19"><i>19</i><span>    the cloth stall | sells | indigo cloth</span></span><span class="l" data-n="20"><i>20</i><span>    ginger | is-a | product</span></span><span class="l" data-n="21"><i>21</i><span>    dried pepper | is-a | product</span></span><span class="l" data-n="22"><i>22</i><span>    indigo cloth | is-a | product</span></span><span class="l" data-n="23"><i>23</i><span>    indigo cloth | costs | 4000 francs a length</span></span><span class="l" data-n="24"><i>24</i><span>    the bakery | is-next-to | the well</span></span><span class="l" data-n="25"><i>25</i><span>    the spice stall | is-next-to | the bakery</span></span><span class="l" data-n="26"><i>26</i><span>    the market | opens-at | 7 in the morning</span></span><span class="l" data-n="27"><i>27</i><span>    the market | closes-on | friday</span></span><span class="l" data-n="28"><i>28</i><span></span></span><span class="l" data-n="29"><i>29</i><span><span class="k">provenance</span></span></span><span class="l" data-n="30"><i>30</i><span>    the market | opens-at | 7 in the morning | source | text | the market&#x27;s board</span></span></div></div>
+  <div class="pane-graph"><div class="head"><span>the graph</span><span>compiled</span></div><div class="graph"><svg viewBox="0 0 600 596" role="img" aria-label="The graph compiled from the market's knowledge: 16 names joined by 18 facts"><g class="e" data-fact="the market | is-part-of | zindara village"><line x1="290" y1="122" x2="290" y2="34"/><text x="290" y="73" text-anchor="middle">is-part-of</text></g><g class="e" data-fact="the bakery | is-part-of | the market"><line x1="96" y1="232" x2="290" y2="122"/><text x="193" y="172" text-anchor="middle">is-part-of</text></g><g class="e" data-fact="the spice stall | is-part-of | the market"><line x1="286" y1="232" x2="290" y2="122"/><text x="288" y="172" text-anchor="middle">is-part-of</text></g><g class="e" data-fact="the cloth stall | is-part-of | the market"><line x1="500" y1="232" x2="290" y2="122"/><text x="395" y="172" text-anchor="middle">is-part-of</text></g><g class="e" data-fact="amina | runs | the bakery"><line x1="42" y1="334" x2="96" y2="232"/><text x="69" y="278" text-anchor="middle">runs</text></g><g class="e" data-fact="fatouma | runs | the spice stall"><line x1="290" y1="346" x2="286" y2="232"/><text x="288" y="284" text-anchor="middle">runs</text></g><g class="e" data-fact="idrissa | runs | the cloth stall"><line x1="558" y1="334" x2="500" y2="232"/><text x="529" y="278" text-anchor="middle">runs</text></g><g class="e" data-fact="the spice stall | sells | ginger"><line x1="286" y1="232" x2="190" y2="452"/><text x="238" y="337" text-anchor="middle">sells</text></g><g class="e" data-fact="the spice stall | sells | dried pepper"><line x1="286" y1="232" x2="392" y2="452"/><text x="339" y="337" text-anchor="middle">sells</text></g><g class="e" data-fact="the cloth stall | sells | indigo cloth"><line x1="500" y1="232" x2="530" y2="452"/><text x="515" y="337" text-anchor="middle">sells</text></g><g class="e" data-fact="ginger | is-a | product"><line x1="190" y1="452" x2="330" y2="562"/><text x="260" y="502" text-anchor="middle">is-a</text></g><g class="e" data-fact="dried pepper | is-a | product"><line x1="392" y1="452" x2="330" y2="562"/><text x="361" y="502" text-anchor="middle">is-a</text></g><g class="e" data-fact="indigo cloth | is-a | product"><line x1="530" y1="452" x2="330" y2="562"/><text x="430" y="502" text-anchor="middle">is-a</text></g><g class="e" data-fact="indigo cloth | costs | 4000 francs a length"><line x1="530" y1="452" x2="500" y2="562"/><text x="515" y="502" text-anchor="middle">costs</text></g><g class="e" data-fact="the bakery | is-next-to | the well"><line x1="96" y1="232" x2="128" y2="334"/><text x="112" y="278" text-anchor="middle">is-next-to</text></g><g class="e" data-fact="the spice stall | is-next-to | the bakery"><line x1="286" y1="232" x2="96" y2="232"/><text x="191" y="227" text-anchor="middle">is-next-to</text></g><g class="e" data-fact="the market | opens-at | 7 in the morning"><line x1="290" y1="122" x2="90" y2="122"/><text x="190" y="117" text-anchor="middle">opens-at</text></g><g class="e" data-fact="the market | closes-on | friday"><line x1="290" y1="122" x2="510" y2="122"/><text x="400" y="117" text-anchor="middle">closes-on</text></g><g class="nd place" data-name="the market"><rect x="237" y="107" width="106" height="30" rx="3"/><text x="290" y="126">the market</text></g><g class="nd place" data-name="zindara village"><rect x="216" y="19" width="149" height="30" rx="3"/><text x="290" y="38">zindara village</text></g><g class="nd place" data-name="the bakery"><rect x="43" y="217" width="106" height="30" rx="3"/><text x="96" y="236">the bakery</text></g><g class="nd place" data-name="the spice stall"><rect x="212" y="217" width="149" height="30" rx="3"/><text x="286" y="236">the spice stall</text></g><g class="nd place" data-name="the cloth stall"><rect x="426" y="217" width="149" height="30" rx="3"/><text x="500" y="236">the cloth stall</text></g><g class="nd person" data-name="amina"><rect x="10" y="319" width="63" height="30" rx="3"/><text x="42" y="338">amina</text></g><g class="nd person" data-name="fatouma"><rect x="250" y="331" width="80" height="30" rx="3"/><text x="290" y="350">fatouma</text></g><g class="nd person" data-name="idrissa"><rect x="518" y="319" width="80" height="30" rx="3"/><text x="558" y="338">idrissa</text></g><g class="nd thing" data-name="ginger"><rect x="154" y="437" width="72" height="30" rx="3"/><text x="190" y="456">ginger</text></g><g class="nd thing" data-name="dried pepper"><rect x="330" y="437" width="123" height="30" rx="3"/><text x="392" y="456">dried pepper</text></g><g class="nd thing" data-name="indigo cloth"><rect x="468" y="437" width="123" height="30" rx="3"/><text x="530" y="456">indigo cloth</text></g><g class="nd thing" data-name="product"><rect x="290" y="547" width="80" height="30" rx="3"/><text x="330" y="566">product</text></g><g class="nd value" data-name="4000 francs a length"><rect x="404" y="547" width="192" height="30" rx="3"/><text x="500" y="566">4000 francs a length</text></g><g class="nd place" data-name="the well"><rect x="84" y="319" width="89" height="30" rx="3"/><text x="128" y="338">the well</text></g><g class="nd value" data-name="7 in the morning"><rect x="11" y="107" width="158" height="30" rx="3"/><text x="90" y="126">7 in the morning</text></g><g class="nd value" data-name="friday"><rect x="474" y="107" width="72" height="30" rx="3"/><text x="510" y="126">friday</text></g></svg></div></div>
+  <div class="pane-talk"><div class="head"><span>ask</span><span>recorded</span></div>
+    <div class="talk">
+      <div class="chips" role="group" aria-label="Questions asked of the market's agent"><button class="chip" type="button" aria-pressed="true">Is the bakery part of Zindara Village?</button><button class="chip" type="button" aria-pressed="false">Who runs the spice stall?</button><button class="chip" type="button" aria-pressed="false">Who keeps the bread stall?</button><button class="chip" type="button" aria-pressed="false">How much is indigo cloth?</button><button class="chip" type="button" aria-pressed="false">Tell me about the spice stall</button><button class="chip" type="button" aria-pressed="false">What happens when a weight is short?</button><button class="chip" type="button" aria-pressed="false">Can you change the price of ginger?</button><button class="chip" type="button" aria-pressed="false">What is the weather today?</button></div>
+      <div class="answer" aria-live="polite"><div class="who">Kadi answers</div><div class="words">Yes. The bakery is part of the market. The market is part of zindara village.</div><div class="why">the bakery | is-part-of | the market <b>knowledge/market.zknw, line 11</b><br>the market | is-part-of | zindara village <b>knowledge/market.zknw, line 10</b></div></div>
+      <div class="rail" aria-label="The step that answered"><span data-step="hello">greeting</span><span data-step="facts">facts</span><span data-step="texts">texts</span><span data-step="library">library</span><span data-step="model">model</span><span data-step="owner">owner's list</span><span data-step="refusal">refusal</span></div>
+      <div class="exit">step: knowledge · exit: 0</div>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="bench-data">[{"q": "Is the bakery part of Zindara Village?", "who": "Kadi", "step": "knowledge", "words": "Yes. The bakery is part of the market. The market is part of zindara village.", "why": [{"fact": "the bakery | is-part-of | the market", "where": "knowledge/market.zknw, line 11", "source": ""}, {"fact": "the market | is-part-of | zindara village", "where": "knowledge/market.zknw, line 10", "source": ""}], "passage": {}, "notRead": [], "exit": 0}, {"q": "Who runs the spice stall?", "who": "Kadi", "step": "knowledge", "words": "Fatouma runs the spice stall.", "why": [{"fact": "fatouma | runs | the spice stall", "where": "knowledge/market.zknw, line 15", "source": ""}], "passage": {}, "notRead": [], "exit": 0}, {"q": "Who keeps the bread stall?", "who": "Kadi", "step": "knowledge", "words": "Amina runs the bakery.", "why": [{"fact": "amina | runs | the bakery", "where": "knowledge/market.zknw, line 14", "source": ""}], "passage": {}, "notRead": [], "exit": 0}, {"q": "How much is indigo cloth?", "who": "Kadi", "step": "knowledge", "words": "Indigo cloth costs 4000 francs a length.", "why": [{"fact": "indigo cloth | costs | 4000 francs a length", "where": "knowledge/market.zknw, line 23", "source": ""}], "passage": {}, "notRead": [], "exit": 0}, {"q": "Tell me about the spice stall", "who": "Kadi", "step": "knowledge", "words": "The spice stall is part of the market. Fatouma runs the spice stall. The spice stall sells ginger. The spice stall sells dried pepper. The spice stall is next to the bakery.", "why": [{"fact": "the spice stall | is-part-of | the market", "where": "knowledge/market.zknw, line 12", "source": ""}, {"fact": "fatouma | runs | the spice stall", "where": "knowledge/market.zknw, line 15", "source": ""}, {"fact": "the spice stall | sells | ginger", "where": "knowledge/market.zknw, line 17", "source": ""}, {"fact": "the spice stall | sells | dried pepper", "where": "knowledge/market.zknw, line 18", "source": ""}, {"fact": "the spice stall | is-next-to | the bakery", "where": "knowledge/market.zknw, line 25", "source": ""}], "passage": {}, "notRead": [], "exit": 0}, {"q": "What happens when a weight is short?", "who": "Kadi", "step": "text", "words": "I found this in \"The rules of the market of Zindara Village\" (texts/market-rules.txt, line 9): A buyer who finds a weight short brings it to the market's keeper the same day. The keeper weighs it again in front of both.", "why": [], "passage": {"text": "A buyer who finds a weight short brings it to the market's keeper the same day. The keeper weighs it again in front of both.", "title": "The rules of the market of Zindara Village", "where": "texts/market-rules.txt, line 9"}, "notRead": ["happens"], "exit": 0}, {"q": "Can you change the price of ginger?", "who": "Kadi", "step": "not-mine", "words": "That is something I do not do: changes no stall's price.", "why": [], "passage": {}, "notRead": [], "exit": 1}, {"q": "What is the weather today?", "who": "Kadi", "step": "outside", "words": "That is outside the 'market' domain (I know 16 names and 8 relations).", "why": [], "passage": {}, "notRead": [], "exit": 1}]</script>
+<p class="recorded">Recorded runs: each answer was given by the program when this page was built, on 29 November 2026. The folder is in the <a href="start.html">download</a>.</p>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">02</div>
+<h2 id="six-problems-of-ai-at-work-six-answers">Six problems of AI at work, six answers</h2>
+
+<div class="duel">
+  <div class="n">1</div><div class="them"><b>The field</b>A large model writes the likeliest sentence. A bank, a clinic or a ministry cannot say where it is written.</div><div class="us"><b>Aicha</b>Every answer names the fact it rests on, with its file and its line.<span>fatouma | runs | the spice stall &nbsp; knowledge/market.zknw, line 15</span></div>
+  <div class="n">2</div><div class="them"><b>The field</b>What a house knows is sent to another company's machines, with every question its people ask.</div><div class="us"><b>Aicha</b>One program and one folder of text, on the house's own machine.<span>one executable · one text file · a folder</span></div>
+  <div class="n">3</div><div class="them"><b>The field</b>An agent acts on its own reading of a sentence, with the hands it was given.</div><div class="us"><b>Aicha</b>The agent says the whole act back and writes on a person's yes. A second yes takes it back.<span>Shall I write it? (yes, no, or change and what)</span></div>
+  <div class="n">4</div><div class="them"><b>The field</b>Where the knowledge stops, the model goes on, in the same confident voice.</div><div class="us"><b>Aicha</b>A refusal, with its step and an exit code that a program can read.<span>step: outside · exit: 1</span></div>
+  <div class="n">5</div><div class="them"><b>The field</b>A model speaks every language except the house's own: its products, its people, its words for things.</div><div class="us"><b>Aicha</b>The language of the house is a file: its names, its relations, the words people use for them.<span>keeps | owner of | owns = runs</span></div>
+  <div class="n">6</div><div class="them"><b>The field</b>A system is tuned by trial, and reviewed after it has answered.</div><div class="us"><b>Aicha</b>Text files under version control, judged before the first question by a check that refuses by name.<span>[zknw-fact @ knowledge/market.zknw, line 9] a fact has three parts</span></div>
+</div>
+<div class="actions"><a class="btn" href="why.html">Read the six in full</a></div>
+</div>
+</section>
+<section class="night">
+<div class="wrap rise">
+<div class="no">03</div>
+<h2 id="nothing-is-written-before-the-yes">Nothing is written before the yes</h2>
+
+<div class="cols">
+  <div>
+    <p class="lead">An act is a conversation. The agent asks for what is missing, says the whole act back in one sentence, and waits. Fatouma runs the spice stall, and she gives the agent a price.</p>
+    <p>Choose her answer. On a yes the agent writes two facts and names them, and the next person who asks is told who said so. On a no, the folder is as it was.</p>
+    <p class="fine">Both endings are the program's own, recorded when this page was built. <a href="how.html#wise-coding-in-one-conversation">How an act is declared</a></p>
+  </div>
+  <div><div class="yes">
+<span class="t">Kadi: Good morning. Ask me about the market.</span>
+<span class="t me">&gt; note a price</span>
+<span class="t">Kadi: Which product? (&#x27;ginger&#x27;, &#x27;dried pepper&#x27; and &#x27;indigo cloth&#x27;)</span>
+<span class="t me">&gt; ginger</span>
+<span class="t">Kadi: At which stall? (&#x27;the bakery&#x27;, &#x27;the spice stall&#x27; and &#x27;the cloth stall&#x27;)</span>
+<span class="t me">&gt; the spice stall</span>
+<span class="t">Kadi: What is its price?</span>
+<span class="t me">&gt; 300 francs a bag</span>
+<span class="t">Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)</span>
+<div class="pick" role="group" aria-label="Answer the agent"><button type="button" data-pick="yes" aria-pressed="false">yes</button><button type="button" data-pick="no" aria-pressed="false">no</button><span class="fine">Choose: both endings were recorded.</span></div>
+<div data-ending="yes" hidden><span class="t me">&gt; yes</span><span class="t wrote">Kadi: Written: ginger | costs | 300 francs a bag (memory/told.zknw). Written: ginger | is-sold-at | the spice stall (memory/told.zknw).</span><span class="t me">$ aicha ask samples/market &quot;How much is ginger?&quot;</span><span class="t">A: Ginger costs 300 francs a bag.</span><span class="t">  - ginger | costs | 300 francs a bag   (memory/told.zknw, line 6; source: told by Fatouma, the day and the hour)</span></div>
+<div data-ending="no" hidden><span class="t me">&gt; no</span><span class="t">Kadi: Nothing is written.</span><span class="t me">$ aicha ask samples/market &quot;How much is ginger?&quot;</span><span class="t">A: I know &#x27;ginger&#x27;, and I have no fact that answers this.</span></div>
+</div></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
+<h2 id="one-agent-three-audiences">One agent, three audiences</h2>
+
+<div class="tiles">
+  <a class="tile terra" href="how.html"><span class="tag">For a house</span><h3>An agent of your own</h3><p>Write what your house knows, compile it, and give the agent your name for it. The folder is the agent.</p><span class="more">How it works →</span></a>
+  <a class="tile teal" href="coding.html"><span class="tag">For programmers</span><h3>An agent that knows Softanza</h3><p>A question on the Softanza library is answered with the definition, its place, and an example the agent ran before saying so.</p><span class="more">Coding →</span></a>
+  <a class="tile indigo" href="agentic.html"><span class="tag">For systems of agents</span><h3>An agent that agents can ask</h3><p>The answer as data, each fact with its place and its source. A program's line starts no act. The folder declares the rest.</p><span class="more">Agentic systems →</span></a>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">05</div>
+<h2 id="measured-with-the-date">Measured, with the date</h2>
+<div class="stats three"><div class="stat"><b>1,030</b><span>assertions in 17 guards hold what the program does, word for word</span></div><div class="stat"><b>259<small> of 259</small></b><span>deliberate faults, each one small break of the program, were noticed by a guard</span></div><div class="stat"><b>49<small> of 49</small></b><span>golden questions of 9 folders are answered to the letter</span></div><div class="stat"><b>14<small> of 14</small></b><span>lines named by a small model under a court, where the program alone named 2</span></div><div class="stat"><b>4</b><span>languages in one campaign of 105 lines, on 4 folders</span></div><div class="stat"><b>6.4<small> MB</small></b><span>is the whole runtime: one executable, on a laptop</span></div></div><p class="recorded">Read from the program's records on 29 November 2026, on one laptop with 32 GB of memory. <a href="evidence.html">Every measure at its size</a></p>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">06</div>
+<h2 id="start-with-one-download">Start with one download</h2>
+
+<div class="dl">
+  <div>
+    <h3>An executable and a sample folder</h3>
+    <p>Unpack the archive, open a terminal in its folder, and ask the market's agent your first question.</p>
+    <pre class="term"><span class="ln"><span class="dim">$</span> aicha ask market "Who runs the spice stall?"</span><span class="ln"><span class="dim">$</span> aicha talk market as Fatouma</span><span class="ln"><span class="dim">$</span> aicha compile market</span></pre>
+  </div>
+  <div><a class="btn go" href="start.html">The four steps</a></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">07</div>
+<h2 id="the-offering-and-the-book">The offering, and the book</h2>
+
+<div class="tiles">
+  <a class="tile ochre" href="offering.html"><span class="tag">Offering</span><h3>Free to use. Work around it, for organisations.</h3><p>The agent and its book are free. Workshops and training, talks, consulting and the building of solutions are discussed case by case.</p><span class="more">The offering →</span></a>
+  <a class="tile plum" href="book.html"><span class="tag">Book</span><h3>Eight parts, thirty chapters, every conversation run.</h3><p>Programmatic Intelligence, the Domain Language Model and Wise Coding, from the first sentence of knowledge to a fleet of agents.</p><span class="more">The book →</span></a>
+</div>
+</div>
+</section>
+</main>
+<div class="weave"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+      <p class="fine">Programmatic Intelligence for governed, sovereign AI agents. © 2026 Mansour Ayouni.</p>
+      <p class="fine">Every run on this site was asked of the program when the site was built. The text is judged by its own declaration, <a href="site.proz">site.proz</a>, the menu by <a href="menu.zayn">menu.zayn</a>, and the two benches by <a href="bench.zayn">bench.zayn</a>.</p>
+    </div>
+    <div>
+      <div class="h">The site</div>
+      <ul><li><a href="why.html">Why</a></li><li><a href="how.html">How it works</a></li><li><a href="coding.html">Coding</a></li><li><a href="agentic.html">Agentic systems</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="offering.html">Offering</a></li><li><a href="start.html">Start</a></li><li><a href="book.html">Book</a></li></ul>
+    </div>
+    <div>
+      <div class="h">The house</div>
+      <ul>
+        <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
+        <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>
+        <li><a href="start.html">Download Aicha</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="aicha.js"></script>
+</body>
+</html>

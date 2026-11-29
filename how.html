@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Aicha works: knowledge compiles into answers</title>
+<meta name="description" content="Programmatic Intelligence in six moves: write the knowledge, compile it, answer from the graph, give the house its language, admit a small model last under a court, and act only on a yes.">
+<meta name="prosa:subject" content="knowledge">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aicha.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="weave thin"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="how.html" aria-current="page">How it works</a><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a><a href="evidence.html">Evidence</a><a href="offering.html">Offering</a><a href="start.html">Start</a><a href="book.html">Book</a></nav>
+    <a class="btn go" href="start.html">Download</a>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+    <div class="kicker">How it works · Programmatic Intelligence</div>
+    <h1 class="fact">
+      <span class="s">Knowledge</span>
+      <span class="r">compiles into</span>
+      <span class="o">answers</span>
+    </h1>
+    <p class="sub">Knowledge that a person wrote is the source of every answer Aicha gives. The approach has a name, Programmatic Intelligence: a program computes the answer, and an AI model proposes and never decides. This page follows one folder from its first sentence to its first act.</p>
+    
+</div></div>
+<section>
+<div class="wrap rise">
+<div class="no">01</div>
+<h2 id="write-what-the-house-knows">Write what the house knows</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">A fact is a sentence cut in three: a subject, a relation, an object. Anyone who knows the house can write one, and anyone can read it back.</p>
+    <p>Above the facts, the owner states laws on relations. <code>is-part-of</code> is transitive: what is part of a part is part of the whole. <code>is-next-to</code> is symmetric. <code>opens-at</code> is unique: the market opens at one hour, and a second line that says otherwise is refused with both lines named.</p>
+    <p>Under the facts, a source: who says that the opening hour is seven. The source travels with the fact into every answer.</p>
+  </div>
+  <div><div class="lbl">samples/market/knowledge/market.zknw</div><pre class="shot"><span class="ln">knowledge &quot;market&quot;</span><span class="ln"></span><span class="ln">ontology</span><span class="ln">    is-part-of | transitive</span><span class="ln">    is-next-to | symmetric</span><span class="ln">    opens-at | unique</span><span class="ln">    costs | unique</span><span class="ln"></span><span class="ln">facts</span><span class="ln">    the market | is-part-of | zindara village</span><span class="ln">    the bakery | is-part-of | the market</span><span class="ln">    the spice stall | is-part-of | the market</span><span class="ln">    the cloth stall | is-part-of | the market</span><span class="ln">    amina | runs | the bakery</span><span class="ln">    fatouma | runs | the spice stall</span><span class="ln">    idrissa | runs | the cloth stall</span><span class="ln">    the spice stall | sells | ginger</span><span class="ln">    the spice stall | sells | dried pepper</span><span class="ln">    the cloth stall | sells | indigo cloth</span><span class="ln">    ginger | is-a | product</span><span class="ln">    dried pepper | is-a | product</span><span class="ln">    indigo cloth | is-a | product</span><span class="ln">    indigo cloth | costs | 4000 francs a length</span><span class="ln">    the bakery | is-next-to | the well</span><span class="ln">    the spice stall | is-next-to | the bakery</span><span class="ln">    the market | opens-at | 7 in the morning</span><span class="ln">    the market | closes-on | friday</span><span class="ln"></span><span class="ln">provenance</span><span class="ln">    the market | opens-at | 7 in the morning | source | text | the market&#x27;s board</span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">02</div>
+<h2 id="compile-it-and-hold-its-promises">Compile it, and hold its promises</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">One command judges the folder, builds the graph, and asks the owner's golden questions.</p>
+    <p>A golden question is a promise: this question gets this answer, to the letter. The compilation asks every one. When the knowledge and a promise disagree, the folder does not compile, and the command names the question, its line, and both sentences.</p>
+    <p>Three exit codes say it to a script: 0, the folder compiles; 1, a promise is broken; 2, the folder is refused.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha compile samples/market</span></span><span class="ln">Aicha folder: samples/market</span><span class="ln"><span class="dim">…</span></span><span class="ln">Refusals: 0</span><span class="ln">Notices: 1</span><span class="ln"><span class="bad">  [charter-kept @ charter.pset] the charter is read and kept with the folder. What binds the agent is the list under &#x27;refuses:&#x27; in aicha.zpia.</span></span><span class="ln"><span class="ok">The folder is accepted.</span></span><span class="ln">The knowledge compiles into a graph: 16 nodes, 18 edges, 8 relations, 4 laws.</span><span class="ln">The golden questions are asked: 9, as written: 9, different: 0.</span><span class="ln"><span class="ok">The folder compiles.</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">03</div>
+<h2 id="an-answer-is-made-in-a-fixed-order">An answer is made in a fixed order</h2>
+
+<div class="cols">
+  <div>
+    <ol class="order">
+      <li><b>A greeting</b>The agent answers a hello in its owner's words.</li>
+      <li><b>The facts and their laws</b>The graph is walked. An answer names every fact it used.</li>
+      <li><b>The texts</b>A passage of the house's documents is quoted whole, with its title and its line.</li>
+      <li><b>The library's door</b>For a folder that declares it: a definition of the Softanza library, and an example run now.</li>
+      <li><b>A small model, under a court</b>Admitted last, on one task: it names which of the folder's questions a free line means.</li>
+      <li><b>The owner's list</b>What the owner excluded is refused in the owner's words.</li>
+      <li class="last"><b>The refusal</b>What is left is outside the domain, and the agent says so.</li>
+    </ol>
+    <p class="fine">The step that answered is printed under every answer.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;What happens when a weight is short?&quot;</span></span><span class="ln">Kadi · market</span><span class="ln">Q: What happens when a weight is short?</span><span class="ln">A: I found this in &quot;The rules of the market of Zindara Village&quot; (texts/market-rules.txt, line 9): A buyer who finds a weight short brings it to the market&#x27;s keeper the same day. The keeper weighs it again in front of both.</span><span class="ln">not read: &#x27;happens&#x27;</span><span class="ln"><span class="dim">step: text</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;Tell me about the spice stall&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: Tell me about the spice stall</span><span class="ln">A: The spice stall is part of the market. Fatouma runs the spice stall. The spice stall sells ginger. The spice stall sells dried pepper. The spice stall is next to the bakery.</span><span class="ln">why:</span><span class="ln">  - the spice stall | is-part-of | the market   (knowledge/market.zknw, line 12)</span><span class="ln">  - fatouma | runs | the spice stall   (knowledge/market.zknw, line 15)</span><span class="ln">  - the spice stall | sells | ginger   (knowledge/market.zknw, line 17)</span><span class="ln">  - the spice stall | sells | dried pepper   (knowledge/market.zknw, line 18)</span><span class="ln">  - the spice stall | is-next-to | the bakery   (knowledge/market.zknw, line 25)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
+<h2 id="the-house-gets-a-language-model-of-its-own">The house gets a language model of its own</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">A Domain Language Model is the language of one house, written down: its names, its relations, the words its people use, the sentences the agent says, and the questions it must answer.</p>
+    <p>It holds no neural network. It is data: a few files that a person edits, and that the compilation tests at every change. A house that speaks French, Spanish or Arabic writes those files in its language, and the program is the same.</p>
+    <p>One line of the lexicon is enough for the agent to read "how much" as the relation <code>costs</code>, and "the bread stall" as the bakery.</p>
+  </div>
+  <div><div class="lbl">samples/market/lexicon/says.txt</div><pre class="shot"><span class="ln"><span class="c"># The words people use for what the agent knows.</span></span><span class="ln">price | how much = costs</span><span class="ln">keeps | owner of | owns = runs</span><span class="ln">shut on | closed on = closes-on</span><span class="ln">the baker&#x27;s | the bread stall = the bakery</span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;How much is indigo cloth?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: How much is indigo cloth?</span><span class="ln">A: Indigo cloth costs 4000 francs a length.</span><span class="ln">why:</span><span class="ln">  - indigo cloth | costs | 4000 francs a length   (knowledge/market.zknw, line 23)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">05</div>
+<h2 id="a-small-model-comes-last-under-a-court">A small model comes last, under a court</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">People do not ask in the words of the file. For a free line, a folder may name a small language model, and the model is given one narrow task: say which of the folder's own questions this line means.</p>
+    <p>The model writes no answer. The answer is still computed from the facts, with its line. And the model is admitted only by a court: the folder's own lines are put to it, and it is kept when it gains more than it loses.</p>
+    <p>On the depot's folder, the program alone named 2 of 14 free lines. With Granite 4.0 1B, a model of one billion learned numbers that runs on a laptop, it named 14. On 16 fresh lines written afterwards, 14.</p>
+  </div>
+  <div><div class="stats"><div class="stat"><b>2<small> of 14</small></b><span>free lines named by the program alone</span></div><div class="stat"><b>14<small> of 14</small></b><span>with Granite 4.0 1B admitted</span></div><div class="stat"><b>+12<small> / −0</small></b><span>lines gained and lost by admitting it</span></div><div class="stat"><b>1.3<small> s</small></b><span>a line, on one laptop with 32 GB of memory</span></div></div></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">06</div>
+<h2 id="wise-coding-in-one-conversation">Wise Coding, in one conversation</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">Wise Coding is what the person who builds the agent practises: the program asks what is missing and refuses to guess.</p>
+    <p>An act is declared in two files, a dialogue and a skill. The dialogue says what the act needs; the skill says what it covers and whether it can be undone. In the conversation the agent offers the names it would accept, says the act back, and takes a change before the yes.</p>
+    <p>Here Fatouma changes the price at the last step. The agent says the new act back whole, and writes on her yes.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha talk samples/market as Fatouma</span></span><span class="ln">Kadi: Good morning. Ask me about the market.</span><span class="ln"><span class="dim">&gt; note a price</span></span><span class="ln">Kadi: Which product? (&#x27;ginger&#x27;, &#x27;dried pepper&#x27; and &#x27;indigo cloth&#x27;)</span><span class="ln"><span class="dim">&gt; ginger</span></span><span class="ln">Kadi: At which stall? (&#x27;the bakery&#x27;, &#x27;the spice stall&#x27; and &#x27;the cloth stall&#x27;)</span><span class="ln"><span class="dim">&gt; the spice stall</span></span><span class="ln">Kadi: What is its price?</span><span class="ln"><span class="dim">&gt; 300 francs a bag</span></span><span class="ln">Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)</span><span class="ln"><span class="dim">&gt; change the price</span></span><span class="ln">Kadi: What is its price?</span><span class="ln"><span class="dim">&gt; 350 francs a bag</span></span><span class="ln">Kadi: I note that ginger costs 350 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)</span><span class="ln"><span class="dim">&gt; yes</span></span><span class="ln"><span class="ok">Kadi: Written: ginger | costs | 350 francs a bag (memory/told.zknw). Written: ginger | is-sold-at | the spice stall (memory/told.zknw).</span></span><span class="ln">Kadi: Goodbye.</span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">07</div>
+<h2 id="every-layer-is-declared">Every layer is declared</h2>
+
+<div class="tiles">
+  <div class="tile terra"><span class="tag">The agent</span><h3>A file says what it is</h3><p>Its name, what it covers, whether its acts can be undone, and what it does not do. An agent that leaves one out is refused before its first answer.</p></div>
+  <div class="tile teal"><span class="tag">The program</span><h3>Text, run by one runtime</h3><p>4,991 lines that can be read, run by Haro, the language of the Softanza platform. Nothing else is installed.</p></div>
+  <div class="tile indigo"><span class="tag">The page</span><h3>A chat, judged as a declaration</h3><p>The chat page is declared in Zayn, the family's language for interfaces: a spoken line is a proposal, and a yes has its way back.</p></div>
+  <div class="tile plum"><span class="tag">The machine</span><h3>A box, declared</h3><p>The machine that hosts an agent is declared for Harobanda, the platform's declared machine, and judged before it is built.</p></div>
+</div>
+<div class="actions"><a class="btn go" href="start.html">Download and try it</a><a class="btn" href="evidence.html">See the measures</a></div>
+</div>
+</section>
+</main>
+<div class="weave"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+      <p class="fine">Programmatic Intelligence for governed, sovereign AI agents. © 2026 Mansour Ayouni.</p>
+      <p class="fine">Every run on this site was asked of the program when the site was built. The text is judged by its own declaration, <a href="site.proz">site.proz</a>, the menu by <a href="menu.zayn">menu.zayn</a>, and the two benches by <a href="bench.zayn">bench.zayn</a>.</p>
+    </div>
+    <div>
+      <div class="h">The site</div>
+      <ul><li><a href="why.html">Why</a></li><li><a href="how.html">How it works</a></li><li><a href="coding.html">Coding</a></li><li><a href="agentic.html">Agentic systems</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="offering.html">Offering</a></li><li><a href="start.html">Start</a></li><li><a href="book.html">Book</a></li></ul>
+    </div>
+    <div>
+      <div class="h">The house</div>
+      <ul>
+        <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
+        <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>
+        <li><a href="start.html">Download Aicha</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="aicha.js"></script>
+</body>
+</html>
