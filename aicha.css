@@ -64,18 +64,23 @@ a:hover { color: var(--indigo); }
 /* the front */
 .hero { position: relative; overflow: hidden; border-bottom: var(--edge); }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr); gap: 20px; align-items: center; padding-top: 40px; }
-.hero .words { padding: 0 88px 56px 0; position: relative; z-index: 2; }
+.hero .words { padding: 0 40px 104px 0; position: relative; z-index: 2; }
 .hero .fact { font-size: clamp(40px, 5.5vw, 80px); }
 .hero .fact span, .hero .kicker { white-space: nowrap; }
 .hero figure { margin: 0; position: relative; align-self: end; }
 .hero figure img { width: 100%; max-width: 620px; margin-left: auto; mix-blend-mode: multiply; }
 .card { background: var(--paper); border: var(--edge); box-shadow: var(--drop); }
-.hero .card { position: absolute; left: -98px; bottom: 16px; width: min(430px, 100%); padding: 14px 16px; z-index: 3; font: 400 14.5px/1.55 var(--mono); }
-.card .q { color: var(--ink2); }
-.card .a { font: 400 17.5px/1.45 var(--text); margin: 6px 0 10px; }
-.card .w { border-top: 1px dashed var(--rule); padding-top: 8px; color: var(--teal); }
-.card .w b { color: var(--ink3); font-weight: 400; }
-.card .st { margin-top: 8px; color: var(--ink3); }
+/* the sample under the figure: a question, its answer, and why, side by side; it stands below the face */
+.hero .proof { grid-column: 1 / -1; position: relative; z-index: 3; margin: -72px 0 44px; display: grid; grid-template-columns: minmax(0, .74fr) minmax(0, 1fr) minmax(0, 1.26fr); }
+.proof > div { padding: 20px 24px 22px; border-right: 1px solid var(--rule); }
+.proof > div:last-child { border-right: 0; }
+.proof b { display: block; font: 600 13px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--terra-d); margin-bottom: 12px; }
+.proof .t { font-size: 19.5px; line-height: 1.45; }
+.proof .ask .t { color: var(--ink2); }
+.written { font: 400 15px/1 var(--mono); display: grid; gap: 6px; }
+.written .l { display: block; background: #ffe2a6; box-shadow: inset 4px 0 0 var(--terra); padding: 9px 12px 9px 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.written .l i { font-style: normal; color: var(--ink3); display: inline-block; min-width: 30px; }
+.proof .where { font: 400 14.5px/1.5 var(--mono); color: var(--ink2); margin-top: 12px; }
 .page { border-bottom: var(--edge); background: var(--cream); }
 .page .wrap { padding-top: 56px; padding-bottom: 56px; }
 
@@ -243,7 +248,6 @@ footer .fine { color: #a69c8a; font-size: 15px; margin-top: 14px; }
   .bench { grid-template-columns: 1fr 1fr; }
   .bench > div.pane-file { grid-column: 1 / -1; border-right: 0; border-top: var(--edge); order: 3; max-height: 280px; overflow: auto; }
   .bench > div.pane-graph { border-right: var(--edge); }
-  .hero .card { left: -30px; }
 }
 @media (max-width: 860px) {
   body { font-size: 16px; }
@@ -256,7 +260,10 @@ footer .fine { color: #a69c8a; font-size: 15px; margin-top: 14px; }
   .hero .words { padding: 0 0 20px 0; }
   .hero .kicker { white-space: normal; }
   .hero figure img { max-width: 380px; margin: 0 auto; }
-  .hero .card { position: relative; left: 0; bottom: 0; width: 100%; margin: -70px 0 30px; }
+  .hero .proof { grid-template-columns: 1fr; margin: -48px 0 30px; }
+  .proof > div { border-right: 0; border-bottom: 1px solid var(--rule); }
+  .proof > div:last-child { border-bottom: 0; }
+  .written .l { white-space: normal; }
   .hero .fact span { white-space: normal; }
   section { padding: 56px 0; }
   .cols, .cols.wide-right, .pair { grid-template-columns: 1fr; gap: 28px; }
