@@ -36,10 +36,11 @@ a:hover { color: var(--indigo); }
 
 /* the top bar */
 .top { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.96); border-bottom: var(--edge); }
-.top .wrap { display: flex; align-items: center; gap: 22px; min-height: 62px; }
-.brand { font: 400 24px/1 var(--display); color: var(--ink); text-decoration: none; letter-spacing: -.01em; display: flex; align-items: baseline; gap: 9px; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; min-height: 62px; }
+.brand { padding: 13px 0 11px; font: 400 24px/1 var(--display); color: var(--ink); text-decoration: none; letter-spacing: -.01em; display: flex; align-items: baseline; gap: 9px; }
 .brand small { font: 600 13px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--terra-d); }
-.menu { display: flex; gap: 2px; margin-left: auto; flex-wrap: wrap; }
+/* the header has two rows: the name and the download, then every page */
+.menu { display: flex; gap: 2px 6px; flex-wrap: wrap; order: 3; flex-basis: 100%; border-top: 1px solid var(--rule); margin: 0 -10px; padding: 2px 0; }
 .menu a { font: 400 16px/1 var(--text); color: var(--ink); text-decoration: none; padding: 9px 10px; border-bottom: 3px solid transparent; }
 .menu a:hover { border-bottom-color: var(--ochre); }
 .menu a[aria-current="page"] { border-bottom-color: var(--terra); }
@@ -48,7 +49,7 @@ a:hover { color: var(--indigo); }
 .btn.go { background: var(--terra); color: #fff; }
 .btn.go:hover { color: #fff; }
 .btn small { font: 400 13.5px/1 var(--mono); opacity: .85; }
-.top .btn { padding: 10px 14px; font-size: 15px; box-shadow: 3px 3px 0 var(--ink); }
+.top .btn { padding: 9px 14px; font-size: 15px; box-shadow: 3px 3px 0 var(--ink); margin-left: auto; }
 .burger { display: none; margin-left: auto; background: none; border: var(--edge); font: 600 14.5px/1 var(--mono); padding: 9px 10px; cursor: pointer; }
 
 /* a sentence cut in three: three lines, the relation in the cloth's terracotta */
@@ -290,7 +291,7 @@ footer .fine { color: #a69c8a; font-size: 15px; margin-top: 14px; }
   .wrap { padding: 0 18px; }
   .burger { display: block; }
   .page::after { width: 210px; opacity: .1; }
-  .menu { display: none; position: absolute; left: 0; right: 0; top: 62px; background: var(--paper); border-bottom: var(--edge); flex-direction: column; padding: 8px 18px 14px; }
+  .menu { display: none; position: absolute; left: 0; right: 0; top: 62px; background: var(--paper); border-bottom: var(--edge); border-top: 0; margin: 0; flex-direction: column; padding: 8px 18px 14px; }
   .menu.open { display: flex; }
   .top .btn { display: none; }
   .hero .wrap { grid-template-columns: 1fr; padding-top: 40px; }

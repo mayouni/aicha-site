@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aicha, part by part: an alternative to model-centred agents</title>
+<meta name="description" content="Each part of an agent built around a large language model, set beside Aicha&#x27;s own answer: skills, context, memory, retrieved files, vectors, tokens and their cost, prompts, the loop, guardrails, security, evaluation, many agents, the trace.">
+<meta name="prosa:subject" content="agent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="aicha.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="weave thin"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="alternative.html" aria-current="page">Alternative</a><a href="how.html">How</a><a href="coding.html">Coding</a><a href="agentic.html">Agentic</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a><a href="offering.html">Offering</a><a href="start.html">Start</a><a href="book.html">Book</a></nav>
+    <a class="btn go" href="start.html">Download</a>
+  </div>
+</header>
+<main id="main">
+<div class="page"><div class="wrap">
+    <div class="kicker">Alternative · part by part</div>
+    <h1 class="fact">
+      <span class="s">An agent,</span>
+      <span class="r">rethought</span>
+      <span class="o">part by part</span>
+    </h1>
+    <p class="sub">An agent built around a large language model is made of a dozen parts: skills, a context, a memory, retrieved files, vectors, tokens, prompts, a loop, guardrails. Aicha has its own answer to each of them, drawn from written knowledge, and it works beside any model stack. This page sets the two side by side, part by part.</p>
+    
+</div></div>
+<section>
+<div class="wrap rise">
+<div class="no">01</div>
+<h2 id="thirteen-parts-side-by-side">Thirteen parts, side by side</h2>
+<div class="table"><table><thead><tr><th>The part</th><th>In a model-centred agent</th><th>Aicha's answer</th></tr></thead><tbody><tr><th>Skills and tools</th><td>A function described in prose; the model decides when to call it, and with what.</td><td>A skill is a file that the folder declares: what it covers, and whether it can be undone. An act that no file declares is refused at the check.</td></tr><tr><th>Context</th><td>A window of tokens, sent again at every turn and cut when it is full.</td><td>The folder is the context. Every fact is found by its name, whatever the size of the knowledge, and a conversation keeps only what its act still needs.</td></tr><tr><th>Memory</th><td>Summaries or vectors that the model writes for itself.</td><td>A file of facts in three parts, written on a person's yes, each with who said it and when, and taken back on a second yes.</td></tr><tr><th>Retrieved files</th><td>Documents cut into pieces by length; the nearest pieces are pasted into the prompt.</td><td>The facts are tried first. A text is quoted whole, as written, with its title and its line.</td></tr><tr><th>Vectors</th><td>A matrix of embeddings, kept in a database of its own.</td><td>A graph with an index: a name or a relation is found by its hash, 100,000 insertions in 59 milliseconds. The house's own words are a file.</td></tr><tr><th>Tokens and their cost</th><td>Every question is priced by the tokens that go in and come out.</td><td>An answer is computed on the house's own processor: 0.52 seconds on 20,000 facts. A small model, where a folder admits one, takes 1.3 seconds for a free line.</td></tr><tr><th>Prompts</th><td>Instructions in prose, tuned by trial, and tuned again for each model.</td><td>A declared language: the words people use, the sentences the agent says and the dialogue of each act, each in a file that the compilation tests.</td></tr><tr><th>The loop</th><td>Plan, act, observe, and again, until the model judges the task done.</td><td>A fixed order of seven steps for an answer, each one printed. An act is a dialogue with a known end: yes, no, or a change.</td></tr><tr><th>Guardrails</th><td>Filters before and after the model, and instructions that it is trusted to follow.</td><td>The owner's list of what the agent leaves to others, the yes before any act, and a model that only names.</td></tr><tr><th>Security</th><td>Keys, a network, and the house's data sent to a service.</td><td>One program and one folder on the house's machine. A model is a file whose digest is checked before it loads, and a product needs the house's key.</td></tr><tr><th>Evaluation</th><td>Sets of prompts, often judged by another model.</td><td>Golden questions held to the letter at every compilation, a court for the model on the house's own lines, and deliberate faults for the program.</td></tr><tr><th>Many agents</th><td>An orchestrating model decides who speaks next.</td><td>A head with no model: each folder reads the line with its own language, and the line goes to the folder that reads the most of it.</td></tr><tr><th>The trace</th><td>Logs of prompts and completions.</td><td>A transcript of every exchange with its step, and under every answer the fact, its file and its line.</td></tr></tbody></table></div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">02</div>
+<h2 id="what-an-answer-costs">What an answer costs</h2>
+<div class="stats"><div class="stat"><b>0</b><span>tokens are bought to answer a question from the facts</span></div><div class="stat"><b>0.52<small> s</small></b><span>to answer a question on 20,000 facts, on a laptop</span></div><div class="stat"><b>277<small> ms</small></b><span>for a head to route 24 questions among 6 folders</span></div><div class="stat"><b>6.4<small> MB</small></b><span>is the runtime; a model is an optional file beside it</span></div></div><p class="recorded">Measured on 29 November 2026, on one laptop with 32 GB of memory.</p>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">03</div>
+<h2 id="beside-any-model-stack">Beside any model stack</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">Aicha takes nothing away from a stack built on a large model. It gives that stack the part a model cannot give itself: an answer that is computed, with its fact and its line.</p>
+    <h3>As the grounded tool of another agent</h3>
+    <p>An agent built on any model asks Aicha one question and receives one line of data: the sentence, each fact with its file, its line and its source, and the step that answered. A refusal comes back the same way, with a word that says why.</p>
+    <h3>As the judge of what a model writes</h3>
+    <p>A coding agent can write a whole folder of knowledge. Three commands judge it, and an exit code says whether it may go on: accepted, a promise broken, or refused.</p>
+    <h3>With a small model inside, last</h3>
+    <p>Where people ask in free words, a folder may admit a small model on its own machine. It names which question a line means, and a court of the folder's own lines decides whether it stays.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/amina &quot;What does millet cake cost?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Aicha&quot;,&quot;step&quot;:&quot;knowledge&quot;,&quot;words&quot;:&quot;Millet cake costs 250 francs.&quot;,&quot;short&quot;:&quot;Millet cake costs 250 francs.&quot;,&quot;written&quot;:[],&quot;input&quot;:&quot;&quot;,&quot;offer&quot;:[],&quot;change&quot;:[],&quot;undo&quot;:false,&quot;sheet&quot;:[],&quot;why&quot;:[{&quot;fact&quot;:&quot;millet cake | costs | 250 francs&quot;,&quot;where&quot;:&quot;knowledge/bakery.zknw, line 18&quot;,&quot;source&quot;:&quot;Amina&#x27;s price board&quot;}],&quot;passage&quot;:{},&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/market &quot;What is the weather tomorrow?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;outside&quot;,&quot;words&quot;:&quot;That is outside the &#x27;market&#x27; domain (I know 16 names and 8 relations).&quot;,&quot;short&quot;:&quot;That is outside the &#x27;market&#x27; domain (I know 16 names and 8 relations).&quot;,&quot;written&quot;:[],&quot;input&quot;:&quot;&quot;,&quot;offer&quot;:[],&quot;change&quot;:[],&quot;undo&quot;:false,&quot;sheet&quot;:[],&quot;why&quot;:[],&quot;passage&quot;:{},&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 1</span></span></pre></div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
+<h2 id="what-the-field-does-well-and-aicha-keeps">What the field does well, and Aicha keeps</h2>
+
+<div class="tiles">
+  <div class="tile teal"><span class="tag">Typed tools</span><h3>A call has a shape</h3><p>The field gave tools a name and a form. Aicha keeps the form and adds the declaration: what the skill covers, and whether its act can be undone.</p></div>
+  <div class="tile terra"><span class="tag">A person in the loop</span><h3>The yes</h3><p>The field asks a person to approve a risky step. Aicha makes it the rule for every act, and gives the yes a way back.</p></div>
+  <div class="tile indigo"><span class="tag">Grounding</span><h3>An answer with its source</h3><p>The field learned to cite the passage a model read. Aicha computes the answer from the fact, so the citation is the answer's own line.</p></div>
+  <div class="tile plum"><span class="tag">Evaluation sets</span><h3>Questions with their answers</h3><p>The field measures a system on questions it must get right. Aicha holds them at every compilation, to the letter.</p></div>
+</div>
+<div class="cols" style="margin-top:44px">
+  <div class="prose">
+    <h3>Where a large model leads</h3>
+    <p>A large model writes, summarises, translates and holds an open conversation on any subject. Aicha answers on what one house wrote down. A house that needs both gives the words to the model, and gives Aicha what must be true and what may be done.</p>
+  </div>
+  <div class="prose">
+    <h3>Where to go from here</h3>
+    <div class="actions"><a class="btn go" href="start.html">Download and try it</a><a class="btn" href="agentic.html">Agentic systems</a><a class="btn" href="evidence.html">The measures</a></div>
+  </div>
+</div>
+</div>
+</section>
+</main>
+<div class="weave"></div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">Aicha <small>a Softanza agent</small></a>
+      <p class="fine">Programmatic Intelligence for governed, sovereign AI agents. © 2026 Mansour Ayouni.</p>
+      <p class="fine">Every run on this site was asked of the program when the site was built. The text is judged by its own declaration, <a href="site.proz">site.proz</a>, the menu by <a href="menu.zayn">menu.zayn</a>, and the two benches by <a href="bench.zayn">bench.zayn</a>.</p>
+    </div>
+    <div>
+      <div class="h">The site</div>
+      <ul><li><a href="why.html">Why</a></li><li><a href="alternative.html">Alternative</a></li><li><a href="how.html">How</a></li><li><a href="coding.html">Coding</a></li><li><a href="agentic.html">Agentic</a></li><li><a href="intelligence.html">Intelligence</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="offering.html">Offering</a></li><li><a href="start.html">Start</a></li><li><a href="book.html">Book</a></li></ul>
+    </div>
+    <div>
+      <div class="h">The house</div>
+      <ul>
+        <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
+        <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>
+        <li><a href="start.html">Download Aicha</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="aicha.js"></script>
+</body>
+</html>
