@@ -87,8 +87,10 @@ a:hover { color: var(--indigo); }
 .written .l { display: block; background: #ffe2a6; box-shadow: inset 4px 0 0 var(--terra); padding: 7px 12px 7px 14px; }
 .written .l i { font-style: normal; color: var(--ink3); display: inline-block; min-width: 30px; }
 .proof .where { font: 400 14.5px/1.5 var(--mono); color: var(--ink2); margin-top: 12px; }
-.page { border-bottom: var(--edge); background: var(--cream); }
-.page .wrap { padding-top: 56px; padding-bottom: 56px; }
+.page { border-bottom: var(--edge); background: var(--cream); position: relative; overflow: hidden; }
+.page .wrap { padding-top: 56px; padding-bottom: 56px; position: relative; z-index: 1; }
+/* the figure of Aicha on every page: her own lines, without colour, barely there */
+.page::after { content: ""; position: absolute; right: max(12px, calc(50% - 640px)); bottom: 0; width: 420px; height: 100%; background: url(img/aicha-lines.webp) no-repeat right 18% / auto 132%; opacity: .13; pointer-events: none; }
 
 /* sections */
 section { padding: 84px 0; border-bottom: 1px solid var(--rule); }
@@ -152,6 +154,7 @@ a.tile .more, .tile a.more { font: 400 14.5px/1 var(--display); color: var(--ter
 .pic img { width: 100%; border: var(--edge); box-shadow: var(--drop); background: var(--paper); }
 .pic figcaption, .phones figcaption { font-size: 15.5px; line-height: 1.5; color: var(--ink2); margin-top: 16px; }
 .phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; margin: 8px 0 18px; }
+.phones.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
 .phones figure { margin: 0; }
 .phones img { width: 100%; border: var(--edge); border-radius: 24px; box-shadow: var(--drop); }
 .stage { font: 400 14.5px/1.5 var(--mono); color: var(--teal); border-top: 1px dashed var(--rule); padding-top: 12px; margin: 14px 0 0; }
@@ -286,6 +289,7 @@ footer .fine { color: #a69c8a; font-size: 15px; margin-top: 14px; }
   body { font-size: 16px; }
   .wrap { padding: 0 18px; }
   .burger { display: block; }
+  .page::after { width: 210px; opacity: .1; }
   .menu { display: none; position: absolute; left: 0; right: 0; top: 62px; background: var(--paper); border-bottom: var(--edge); flex-direction: column; padding: 8px 18px 14px; }
   .menu.open { display: flex; }
   .top .btn { display: none; }

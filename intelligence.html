@@ -38,7 +38,7 @@
 <div class="no">01</div>
 <h2 id="a-question-spoken-an-answer-said">A question spoken, an answer said</h2>
 
-<p class="lead">Each card is one exchange. The agent was given a recording, showed the line it heard, answered that line from its facts, and said the answer into a sound file. Press a button to hear either side.</p>
+<p class="lead">Each card is one exchange. The agent was given a recording, showed the line it heard, answered that line from its facts, and said the answer into a sound file, and a button plays either side.</p>
 <div class="voices"><div class="voice">
   <div class="turn you"><button class="play" type="button" aria-label="Hear what the person says"></button><div><b>You say</b><div class="t">who approves a refund.</div><div class="where">as Aicha heard it</div></div></div>
   <div class="turn her"><button class="play" type="button" aria-label="Hear the answer of Aicha"></button><div><b>Aicha answers aloud</b><div class="t">The manager approves a refund.</div><div class="where">the manager | approves | a refund · (knowledge/store.zknw, line 9)</div></div></div>
@@ -61,7 +61,7 @@
     <h3>What was heard is shown first</h3>
     <p>A heard line is a claim of the ear, and it is put in front of the person before anything rests on it. Every step that follows is the agent of the other pages: the facts, their line, and the yes before an act.</p>
     <h3>The house's own names</h3>
-    <p>A folder gives its ear a short list of the names that exist only in that house, and the ear hears them as written. The third card asks for Tamba Depot by name.</p>
+    <p>A folder gives its ear a short list of the names that exist only in that house, and the ear hears them as written: the third card asks for Tamba Depot by name.</p>
   </div>
   <div><div class="stats"><div class="stat"><b>14<small> of 15</small></b><span>recordings heard word for word by Whisper small, in this program's own guard</span></div><div class="stat"><b>4.7<small> s</small></b><span>to hear one recording, on a laptop</span></div><div class="stat"><b>0.92</b><span>of English recordings heard right in the library's measure of 16 November 2026</span></div><div class="stat"><b>0.87<small> · 0.83</small></b><span>of French and of Arabic recordings, among 52</span></div></div></div>
 </div>
@@ -70,19 +70,35 @@
 <section class="alt">
 <div class="wrap rise">
 <div class="no">02</div>
-<h2 id="the-senses-of-the-stack-each-with-its-measure">The senses of the stack, each with its measure</h2>
-<div class="table"><table><thead><tr><th>A capability</th><th>What it does, on the machine</th><th>Measured in the library</th><th>In Aicha</th></tr></thead><tbody><tr><th>Hearing</th><td>A speech model turns a recording into a line, in the language of the folder.</td><td>English 0.92, French 0.87, Arabic 0.83, on 52 recordings (16 November 2026)</td><td>Built in: <code>aicha hear</code>, and the chat page's microphone</td></tr><tr><th>A voice</th><td>A voice installed on the machine says a sentence into a sound file.</td><td>The sounds of this page</td><td>Built in: <code>aicha say</code>, and the chat page's listen button</td></tr><tr><th>Reading a picture</th><td>The text of a photographed page or label, line by line, with the place of each line.</td><td>0.82 on 17 pages with the machine's own reader, 0.65 on 26 with the stack's models (5 November 2026)</td><td>The next sense of the program, entered the way hearing was</td></tr><tr><th>Codes</th><td>The QR codes and the barcodes of a picture.</td><td>0.989 on 366 pictures (4 November 2026)</td><td>In the Softanza library</td></tr><tr><th>Objects</th><td>What a picture holds, by label, or the thing a few words name.</td><td>0.88 on 40 pictures; found by words 0.79 on 320 pairs (2 November 2026)</td><td>In the Softanza library</td></tr><tr><th>A picture in words</th><td>A small vision model describes a picture in a sentence.</td><td>0.879 on 99 pictures (3 November 2026)</td><td>In the Softanza library</td></tr><tr><th>A small language model</th><td>A model of one billion learned numbers names what a free line means, under a grammar.</td><td>14 of 14 free lines, where the program alone named 2</td><td>Built in: it comes last, under the court of a folder</td></tr></tbody></table></div><p class="fine">The library's measures are read in its own records on 29 November 2026; each counts one set of recordings or pictures, on one machine, with no network.</p>
+<h2 id="a-note-photographed-read-and-answered">A note photographed, read and answered</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">Reading entered the program the way hearing did. A folder names its eye in one line, and a picture becomes a line of text that is shown before it is answered.</p>
+    <p>Here a customer's note, written in French, is given to the agent of a village market. The reader that the machine itself has turns the picture into its sentence, and the agent answers that sentence from its facts, with the line and the source.</p>
+    <p>A picture that is absent, of another kind or too large is refused with its reason, and so is a folder that names no eye. A line that was read starts no act alone: the yes still belongs to a person.</p>
+    <figure class="pic" style="max-width:520px"><img src="img/note-fr.png" width="900" height="260" loading="lazy" alt="A note in French, in black letters on white: Combien coûte le pain ?"><figcaption>The picture the agent was given, a note of one line in French.</figcaption></figure>
+  </div>
+  <div><div class="lbl">samples/marche/models/use.txt</div><pre class="shot"><span class="ln"><span class="c"># Le modèle de parole avec lequel elle entend.</span></span><span class="ln">ear: ggml-small.bin</span><span class="ln"><span class="c"># Ce que l&#x27;agent lit dans une image : le lecteur de la machine elle-même.</span></span><span class="ln">eye: platform</span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha read samples/marche guards/pictures/note-fr.png</span></span><span class="ln">read: Combien coûte le pain ?</span><span class="ln">Aïcha · marché</span><span class="ln">Q: Combien coûte le pain ?</span><span class="ln">A: Le pain coûte 150 francs.</span><span class="ln">why:</span><span class="ln">  - le pain | coûte | 150 francs   (knowledge/marche.zknw, ligne 21; source: l&#x27;ardoise d&#x27;Amina)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
 </div>
 </section>
 <section>
 <div class="wrap rise">
 <div class="no">03</div>
+<h2 id="the-senses-of-the-stack-each-with-its-measure">The senses of the stack, each with its measure</h2>
+<div class="table"><table><thead><tr><th>A capability</th><th>What it does, on the machine</th><th>Measured in the library</th><th>In Aicha</th></tr></thead><tbody><tr><th>Hearing</th><td>A speech model turns a recording into a line, in the language of the folder.</td><td>English 0.92, French 0.87, Arabic 0.83, on 52 recordings (16 November 2026)</td><td>Built in: <code>aicha hear</code>, and the chat page's microphone</td></tr><tr><th>A voice</th><td>A voice installed on the machine says a sentence into a sound file.</td><td>The sounds of this page</td><td>Built in: <code>aicha say</code>, and the chat page's listen button</td></tr><tr><th>Reading a picture</th><td>The text of a photographed page or label, line by line, with the place of each line.</td><td>0.82 on 17 pages with the machine's own reader, 0.65 on 26 with the stack's models (5 November 2026)</td><td>Built in: <code>aicha read</code>, with the reader the machine itself has</td></tr><tr><th>Codes</th><td>The QR codes and the barcodes of a picture.</td><td>0.989 on 366 pictures (4 November 2026)</td><td>In the Softanza library</td></tr><tr><th>Objects</th><td>What a picture holds, by label, or the thing a few words name.</td><td>0.88 on 40 pictures; found by words 0.79 on 320 pairs (2 November 2026)</td><td>In the Softanza library</td></tr><tr><th>A picture in words</th><td>A small vision model describes a picture in a sentence.</td><td>0.879 on 99 pictures (3 November 2026)</td><td>In the Softanza library</td></tr><tr><th>A small language model</th><td>A model of one billion learned numbers names what a free line means, under a grammar.</td><td>14 of 14 free lines, where the program alone named 2</td><td>Built in: it comes last, under the court of a folder</td></tr></tbody></table></div><p class="fine">The library's measures are read in its own records on 29 November 2026; each counts one set of recordings or pictures, on one machine, with no network.</p>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
 <h2 id="one-conversation-over-all-of-it">One conversation over all of it</h2>
 
 <div class="tiles">
-  <div class="tile teal"><span class="tag">A sense proposes</span><h3>A line, shown before it is answered</h3><p>The ear gives a line. The reader of pictures gives lines. Each is shown as text, and a person can correct it before it counts.</p></div>
+  <div class="tile teal"><span class="tag">A sense proposes</span><h3>A line, shown before it is answered</h3><p>The ear gives a line, and so does the eye, and each is shown as text before anything rests on it.</p></div>
   <div class="tile terra"><span class="tag">The facts answer</span><h3>The same answer, by any door</h3><p>A line that was typed, heard or read is answered from the same facts, with the same file and line under it.</p></div>
-  <div class="tile indigo"><span class="tag">A person decides</span><h3>An act waits for the yes</h3><p>A spoken yes and a touched yes are the same yes. A sense starts no act alone.</p></div>
+  <div class="tile indigo"><span class="tag">A person decides</span><h3>An act waits for the yes</h3><p>A spoken yes and a touched yes are the same yes, and a sense starts no act alone.</p></div>
   <div class="tile plum"><span class="tag">The house keeps it</span><h3>Models as files on a disk</h3><p>Each model is a file that the folder names, checked by its digest before it loads, on a processor with no graphics card.</p></div>
 </div>
 <div class="actions"><a class="btn go" href="start.html">Download and try it</a><a class="btn" href="how.html">See how it works</a></div>
