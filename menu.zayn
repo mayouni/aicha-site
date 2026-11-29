@@ -4,7 +4,7 @@
 
 DEFINE NAV_GRAPH main_menu (
   SATISFIES [LOCATE],
-  ENTRIES [why_part, how_part, coding_part, offering, start_part]
+  ENTRIES [why_part, how_part, coding_part, adoption_part, start_part]
 )
 
 DEFINE NAV_GRAPH why_part (
@@ -33,7 +33,13 @@ DEFINE NAV_GRAPH coding_part (
 DEFINE NAV_GRAPH coding (LABEL "Coding", TARGET coding)
 DEFINE NAV_GRAPH agentic (LABEL "Agentic systems", TARGET agentic)
 
-DEFINE NAV_GRAPH offering (LABEL "Offering", TARGET offering)
+DEFINE NAV_GRAPH adoption_part (
+  LABEL "Adoption",
+  TARGET adoption,
+  ENTRIES [adoption, offering]
+)
+DEFINE NAV_GRAPH adoption (LABEL "Real projects", TARGET adoption)
+DEFINE NAV_GRAPH offering (LABEL "The offering", TARGET offering)
 
 DEFINE NAV_GRAPH start_part (
   LABEL "Start",
