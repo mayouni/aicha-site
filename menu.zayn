@@ -3,7 +3,7 @@
 
 DEFINE NAV_GRAPH main_menu (
   SATISFIES [LOCATE],
-  ENTRIES [why, alternative, how, coding, agentic, intelligence, evidence, offering, start, book]
+  ENTRIES [why, alternative, how, coding, agentic, intelligence, evidence, research, offering, start, book]
 )
 
 DEFINE NAV_GRAPH why (LABEL "Why", TARGET why)
@@ -13,6 +13,7 @@ DEFINE NAV_GRAPH coding (LABEL "Coding", TARGET coding)
 DEFINE NAV_GRAPH agentic (LABEL "Agentic", TARGET agentic)
 DEFINE NAV_GRAPH intelligence (LABEL "Intelligence", TARGET intelligence)
 DEFINE NAV_GRAPH evidence (LABEL "Evidence", TARGET evidence)
+DEFINE NAV_GRAPH research (LABEL "Research", TARGET research)
 DEFINE NAV_GRAPH offering (LABEL "Offering", TARGET offering)
 DEFINE NAV_GRAPH start (LABEL "Start", TARGET start)
 DEFINE NAV_GRAPH book (LABEL "Book", TARGET book)
