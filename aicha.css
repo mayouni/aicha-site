@@ -63,16 +63,20 @@ a:hover { color: var(--indigo); }
 
 /* the front */
 .hero { position: relative; overflow: hidden; border-bottom: var(--edge); }
-.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr); gap: 20px; align-items: center; padding-top: 40px; }
-.hero .words { padding: 0 40px 104px 0; position: relative; z-index: 2; }
-.hero .fact { font-size: clamp(40px, 5.5vw, 80px); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(0, .86fr); gap: 20px; align-items: center; padding-top: 24px; }
+.hero .words { padding: 0 40px 96px 0; position: relative; z-index: 2; }
+.hero .fact { font-size: clamp(40px, 4.8vw, 68px); }
+.hero .kicker { margin-bottom: 16px; }
+.hero .sub { font-size: clamp(18.5px, 1.45vw, 20.5px); margin-top: 20px; }
+.hero .actions { margin-top: 24px; }
+.hero .under { margin-top: 16px; }
 .hero .fact span, .hero .kicker { white-space: nowrap; }
 .hero figure { margin: 0; position: relative; align-self: end; }
 .hero figure img { width: 100%; max-width: 620px; margin-left: auto; mix-blend-mode: multiply; }
 .card { background: var(--paper); border: var(--edge); box-shadow: var(--drop); }
 /* the sample under the figure: a question, its answer, and why, side by side; it stands below the face */
-.hero .proof { grid-column: 1 / -1; position: relative; z-index: 3; margin: -72px 0 44px; display: grid; grid-template-columns: minmax(0, .74fr) minmax(0, 1fr) minmax(0, 1.26fr); }
-.proof > div { padding: 20px 24px 22px; border-right: 1px solid var(--rule); }
+.hero .proof { grid-column: 1 / -1; position: relative; z-index: 3; margin: -76px 0 36px; display: grid; grid-template-columns: minmax(0, .74fr) minmax(0, 1fr) minmax(0, 1.26fr); }
+.proof > div { padding: 16px 22px 18px; border-right: 1px solid var(--rule); }
 .proof > div:last-child { border-right: 0; }
 .proof b { display: block; font: 600 13px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--terra-d); margin-bottom: 12px; }
 .proof .t { font-size: 19.5px; line-height: 1.45; }
