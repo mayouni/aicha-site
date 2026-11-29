@@ -111,7 +111,14 @@ section.night a { color: var(--ochre); }
 .no { font: 600 14px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--terra-d); display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
 .no::after { content: ""; height: 2px; width: 56px; background: currentColor; }
 .night .no { color: var(--ochre); }
-h2 { font: 400 clamp(28px, 3.4vw, 46px)/1.06 var(--display); letter-spacing: -.015em; margin: 0 0 22px; max-width: 22ch; }
+/* a title takes the line it has: no width holds it short of its column. Balance is on for every text block, as the Zayn design
+   system asks (its rule B, check K11): a title that must wrap comes out in lines of even length, and a paragraph's last line
+   is never one word alone. No title carries a break placed by hand. */
+h1, h2, h3, .kicker, th, td, .tag { text-wrap: balance; }
+p, li, dd, figcaption, .sub, .lead { text-wrap: pretty; }
+/* a short name at the head of a table's row stays on one line: its column has the room */
+.table tbody th.one { white-space: nowrap; }
+h2 { font: 400 clamp(28px, 3.4vw, 46px)/1.06 var(--display); letter-spacing: -.015em; margin: 0 0 22px; }
 h3 { font: 400 19.5px/1.25 var(--display); letter-spacing: -.005em; margin: 0 0 10px; }
 p { margin: 0 0 16px; }
 .lead { font-size: 20px; max-width: 64ch; }
@@ -332,6 +339,7 @@ footer .fine { color: #a69c8a; font-size: 15px; margin-top: 14px; }
   .cols, .cols.wide-right, .pair { grid-template-columns: 1fr; gap: 28px; }
   .stats, .stats.three { grid-template-columns: 1fr 1fr; }
   .phones, .phones.three { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .table tbody th.one { white-space: normal; }
   .duel { grid-template-columns: 44px 1fr; }
   .duel .us { grid-column: 2; border-left: 0; border-top: 1px dashed var(--rule); padding: 16px 0 26px; }
   .duel .them { border-bottom: 0; padding-bottom: 14px; }

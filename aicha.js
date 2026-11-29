@@ -96,6 +96,43 @@
     });
   });
 
+  // ---- balance: a block of text that wraps ends on a line at least a third as long as its widest (the Zayn design system's
+  // rule B, check K11, applied as that site applies it). The text is laid out at its full width, then narrowed only as far as
+  // its last line needs; a block that no narrowing mends is balanced instead. Titles and table cells are balanced in the stylesheet.
+  var lineWidths = function (p) {
+    var r = document.createRange();
+    r.selectNodeContents(p);
+    var rects = [].slice.call(r.getClientRects()).filter(function (b) { return b.width > 0; }).sort(function (a, b) { return a.top - b.top; });
+    var lines = [];
+    rects.forEach(function (b) {
+      var mid = (b.top + b.bottom) / 2, last = lines[lines.length - 1];
+      if (last && mid > last.top && mid < last.bottom) {
+        last.left = Math.min(last.left, b.left); last.right = Math.max(last.right, b.right); last.bottom = Math.max(last.bottom, b.bottom);
+      } else {
+        lines.push({ top: b.top, bottom: b.bottom, left: b.left, right: b.right });
+      }
+    });
+    return lines.map(function (l) { return l.right - l.left; });
+  };
+  var shortLast = function (w) { return w.length > 1 && w[w.length - 1] < Math.max.apply(null, w) / 3; };
+  var mend = function () {
+    document.querySelectorAll("main p, main li, main figcaption, .sub, footer p").forEach(function (p) {
+      if (p.closest("pre, table, nav, dialog, .term, .shot, .yes, .file, .bench, .voice")) { return; }
+      p.style.maxWidth = ""; p.style.textWrap = "";
+      if (!shortLast(lineWidths(p))) { return; }
+      var full = Math.floor(p.getBoundingClientRect().width), best = 0, step = Math.max(4, Math.round(full * 0.02));
+      for (var w = full - step; w >= full * 0.7 && !best; w -= step) {
+        p.style.maxWidth = w + "px";
+        if (!shortLast(lineWidths(p))) { best = w; }
+      }
+      if (best) { p.style.maxWidth = best + "px"; } else { p.style.maxWidth = ""; p.style.textWrap = "balance"; }
+    });
+  };
+  var mending = 0;
+  var mendSoon = function () { clearTimeout(mending); mending = setTimeout(mend, 120); };
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(mend); } else { window.addEventListener("load", mend); }
+  window.addEventListener("resize", mendSoon);
+
   // ---- a picture, enlarged: a press shows it as large as the screen allows, with its caption; a press, or Escape, closes it.
   // With no script the link opens the picture itself.
   var zooms = document.querySelectorAll("a.zoom");
