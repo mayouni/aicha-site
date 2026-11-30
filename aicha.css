@@ -117,7 +117,7 @@ section.night a { color: var(--ochre); }
 h1, h2, h3, .kicker, th, td, .tag { text-wrap: balance; }
 p, li, dd, figcaption, .sub, .lead { text-wrap: pretty; }
 /* a short name at the head of a table's row stays on one line: its column has the room */
-.table tbody th.one { white-space: nowrap; }
+.table tbody th.one, .table tbody td b.one { white-space: nowrap; }
 h2 { font: 400 clamp(28px, 3.4vw, 46px)/1.06 var(--display); letter-spacing: -.015em; margin: 0 0 22px; }
 h3 { font: 400 19.5px/1.25 var(--display); letter-spacing: -.005em; margin: 0 0 10px; }
 p { margin: 0 0 16px; }

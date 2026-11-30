@@ -42,9 +42,9 @@
 <div class="cols">
   <div class="prose">
     <h3>The problem</h3>
-    <p>A large AI model writes the likeliest continuation of a question. The sentence reads well, and it has no place: nobody in the house can open a file and show where it is written. In a bank, a hospital or a court, that is the first thing asked.</p>
+    <p>A large AI model writes the likeliest continuation of a question. The sentence reads well, and it has no place: nobody in the organisation can open a file and show where it is written. In a bank, a hospital or a court, that is the first thing asked.</p>
     <h3>What Aicha does</h3>
-    <p>The house writes what it knows as sentences of three parts. The program compiles them into a graph, and the graph answers. Under each answer stand the facts it rests on, each with its file and its line. Here the answer needed two facts and a law: <code>is-part-of</code> is declared transitive, so the program walked from the bakery to the market to the village.</p>
+    <p>The organisation writes what it knows as sentences of three parts. The program compiles them into a graph, and the graph answers. Under each answer stand the facts it rests on, each with its file and its line. Here the answer needed two facts and a law: <code>is-part-of</code> is declared transitive, so the program walked from the bakery to the market to the village.</p>
   </div>
   <div><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;Is the bakery part of Zindara Village?&quot;</span></span><span class="ln">Kadi · market</span><span class="ln">Q: Is the bakery part of Zindara Village?</span><span class="ln">A: Yes. The bakery is part of the market. The market is part of zindara village.</span><span class="ln">why:</span><span class="ln">  - the bakery | is-part-of | the market   (knowledge/market.zknw, line 11)</span><span class="ln">  - the market | is-part-of | zindara village   (knowledge/market.zknw, line 10)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
 </div>
@@ -53,14 +53,14 @@
 <section class="alt">
 <div class="wrap rise">
 <div class="no">02</div>
-<h2 id="what-a-house-knows-stays-in-the-house">What a house knows stays in the house</h2>
+<h2 id="what-an-organisation-knows-stays-in-the-organisation">What an organisation knows stays in the organisation</h2>
 
 <div class="cols">
   <div class="prose">
     <h3>The problem</h3>
-    <p>To use a large model, a house sends it what it knows: its documents, its prices, its customers' questions. The knowledge leaves the building at each question, and the answer depends on another company's service.</p>
+    <p>To use a large model, an organisation sends it what it knows: its documents, its prices, its customers' questions. The knowledge leaves the building at each question, and the answer depends on another company's service.</p>
     <h3>What Aicha does</h3>
-    <p>Everything is on the house's own machine. The runtime is one executable. The agent's program is one text file that a person can read. The knowledge is a folder of text. A model is optional: where a folder names one, it is a file on the disk, and the folder stays sound on a machine that has none.</p>
+    <p>Everything is on the organisation's own machine. The runtime is one executable. The agent's program is one text file that a person can read. The knowledge is a folder of text. A model is optional: where a folder names one, it is a file on the disk, and the folder stays sound on a machine that has none.</p>
   </div>
   <div><div class="table"><table><thead><tr><th>On the machine</th><th>What it is</th></tr></thead><tbody><tr><th class="one">The runtime</th><td>one executable, 6.4 MB</td></tr><tr><th class="one">The agent's program</th><td>one text file of 5,081 lines</td></tr><tr><th class="one">The agent</th><td>a folder of text files, under version control</td></tr><tr><th class="one">A small model</th><td>optional: a file on the disk, admitted by a court of the folder</td></tr><tr><th class="one">The chat page</th><td>served on the machine's own address</td></tr></tbody></table></div></div>
 </div>
@@ -91,7 +91,7 @@
 <div class="cols">
   <div class="prose">
     <h3>The problem</h3>
-    <p>A model has an answer for everything. Where the house's knowledge ends, it goes on in the same voice, and the invented sentence looks like the true one.</p>
+    <p>A model has an answer for everything. Where the organisation's knowledge ends, it goes on in the same voice, and the invented sentence looks like the true one.</p>
     <h3>What Aicha does</h3>
     <p>A question outside the folder's domain is refused, and the refusal says what the agent does know. A request the owner excluded is refused in the owner's own words. Each refusal has a step, and the run ends with exit code 1, so that a program calling the agent knows it without reading the sentence.</p>
   </div>
@@ -102,14 +102,14 @@
 <section>
 <div class="wrap rise">
 <div class="no">05</div>
-<h2 id="the-agent-speaks-the-house-s-own-language">The agent speaks the house's own language</h2>
+<h2 id="the-agent-speaks-the-organisation-s-own-language">The agent speaks the organisation's own language</h2>
 
 <div class="cols">
   <div class="prose">
     <h3>The problem</h3>
-    <p>A general model knows the world's languages and none of the house's: which word its people use for which thing, the names of its products, the stall everybody calls by its keeper.</p>
+    <p>A general model knows the world's languages and none of the organisation's: which word its people use for which thing, the names of its products, the stall everybody calls by its keeper.</p>
     <h3>What Aicha does</h3>
-    <p>The language of the house is a file. One line says that "keeps" and "owner of" mean the relation <code>runs</code>, another that "the bread stall" is the bakery. The same file works in any language: the campaign ran 105 lines in 4 languages, and one head sends each line to the folder that reads it.</p>
+    <p>The language of the organisation is a file. One line says that "keeps" and "owner of" mean the relation <code>runs</code>, another that "the bread stall" is the bakery. The same file works in any language: the campaign ran 105 lines in 4 languages, and one head sends each line to the folder that reads it.</p>
   </div>
   <div><div class="lbl">samples/market/lexicon/says.txt</div><pre class="shot"><span class="ln"><span class="c"># The words people use for what the agent knows.</span></span><span class="ln">price | how much = costs</span><span class="ln">keeps | owner of | owns = runs</span><span class="ln">shut on | closed on = closes-on</span><span class="ln">the baker&#x27;s | the bread stall = the bakery</span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;Who keeps the bread stall?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: Who keeps the bread stall?</span><span class="ln">A: Amina runs the bakery.</span><span class="ln">why:</span><span class="ln">  - amina | runs | the bakery   (knowledge/market.zknw, line 14)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha among campaign &quot;¿Cuánto cuesta el jarabe?&quot;</span></span><span class="ln">head: cooperative 0, farmacia 5, makhbaza 0, school 0  -&gt;  farmacia</span><span class="ln">Aixa · farmacia</span><span class="ln">Q: ¿Cuánto cuesta el jarabe?</span><span class="ln">A: El jarabe cuesta 6 euros.</span><span class="ln">why:</span><span class="ln">  - el jarabe | cuesta | 6 euros   (knowledge/farmacia.zknw, línea 21; fuente: la lista de precios del mostrador)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
 </div>
@@ -146,7 +146,7 @@
       <nav class="map" aria-label="The site, part by part"><div><b>Why</b><a href="why.html">The problems</a><a href="alternative.html">The alternative</a><a href="research.html">The research</a></div><div><b>How</b><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div><div><b>Build</b><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a></div><div><b>Adoption</b><a href="adoption.html">Real projects</a><a href="offering.html">The offering</a></div><div><b>Start</b><a href="start.html">First steps</a><a href="book.html">The book</a></div></nav>
     </div>
     <div>
-      <div class="h">The house</div>
+      <div class="h">Go further</div>
       <ul>
         <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
         <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>

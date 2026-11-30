@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Aicha works: knowledge compiles into answers</title>
-<meta name="description" content="Programmatic Intelligence in six moves: write the knowledge, compile it, answer from the graph, give the house its language, admit a small model last under a court, and act only on a yes.">
+<meta name="description" content="Programmatic Intelligence in six moves: write the knowledge, compile it, answer from the graph, give the organisation its language, admit a small model last under a court, and act only on a yes.">
 <meta name="prosa:subject" content="knowledge">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,11 +37,11 @@
 <section>
 <div class="wrap rise">
 <div class="no">01</div>
-<h2 id="write-what-the-house-knows">Write what the house knows</h2>
+<h2 id="write-what-the-organisation-knows">Write what the organisation knows</h2>
 
 <div class="cols">
   <div class="prose">
-    <p class="lead">A fact is a sentence cut in three: a subject, a relation, an object. Anyone who knows the house can write one, and anyone can read it back.</p>
+    <p class="lead">A fact is a sentence cut in three: a subject, a relation, an object. Anyone who knows the organisation can write one, and anyone can read it back.</p>
     <p>Above the facts, the owner states laws on relations. <code>is-part-of</code> is transitive: what is part of a part is part of the whole. <code>is-next-to</code> is symmetric. <code>opens-at</code> is unique: the market opens at one hour, and a second line that says otherwise is refused with both lines named.</p>
     <p>Under the facts, a source: who says that the opening hour is seven. The source travels with the fact into every answer.</p>
   </div>
@@ -74,7 +74,7 @@
     <ol class="order">
       <li><b>A greeting</b>The agent answers a hello in its owner's words.</li>
       <li><b>The facts and their laws</b>The graph is walked. An answer names every fact it used.</li>
-      <li><b>The texts</b>A passage of the house's documents is quoted whole, with its title and its line.</li>
+      <li><b>The texts</b>A passage of the organisation's documents is quoted whole, with its title and its line.</li>
       <li><b>The library's door</b>For a folder that declares it: a definition of the Softanza library, and an example run now.</li>
       <li><b>A small model, under a court</b>Admitted last, on one task: it names which of the folder's questions a free line means.</li>
       <li><b>The owner's list</b>What the owner excluded is refused in the owner's words.</li>
@@ -89,12 +89,12 @@
 <section class="alt">
 <div class="wrap rise">
 <div class="no">04</div>
-<h2 id="the-house-gets-a-language-model-of-its-own">The house gets a language model of its own</h2>
+<h2 id="the-organisation-gets-a-language-model-of-its-own">The organisation gets a language model of its own</h2>
 
 <div class="cols">
   <div class="prose">
-    <p class="lead">A Domain Language Model is the language of one house, written down: its names, its relations, the words its people use, the sentences the agent says, and the questions it must answer.</p>
-    <p>It holds no neural network. It is data: a few files that a person edits, and that the compilation tests at every change. A house that speaks French, Spanish or Arabic writes those files in its language, and the program is the same.</p>
+    <p class="lead">A Domain Language Model is the language of one organisation, written down: its names, its relations, the words its people use, the sentences the agent says, and the questions it must answer.</p>
+    <p>It holds no neural network. It is data: a few files that a person edits, and that the compilation tests at every change. An organisation that speaks French, Spanish or Arabic writes those files in its language, and the program is the same.</p>
     <p>One line of the lexicon is enough for the agent to read "how much" as the relation <code>costs</code>, and "the bread stall" as the bakery.</p>
   </div>
   <div><div class="lbl">samples/market/lexicon/says.txt</div><pre class="shot"><span class="ln"><span class="c"># The words people use for what the agent knows.</span></span><span class="ln">price | how much = costs</span><span class="ln">keeps | owner of | owns = runs</span><span class="ln">shut on | closed on = closes-on</span><span class="ln">the baker&#x27;s | the bread stall = the bakery</span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha ask samples/market &quot;How much is indigo cloth?&quot;</span></span><span class="ln"><span class="dim">…</span></span><span class="ln">Q: How much is indigo cloth?</span><span class="ln">A: Indigo cloth costs 4000 francs a length.</span><span class="ln">why:</span><span class="ln">  - indigo cloth | costs | 4000 francs a length   (knowledge/market.zknw, line 23)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
@@ -159,7 +159,7 @@
       <nav class="map" aria-label="The site, part by part"><div><b>Why</b><a href="why.html">The problems</a><a href="alternative.html">The alternative</a><a href="research.html">The research</a></div><div><b>How</b><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div><div><b>Build</b><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a></div><div><b>Adoption</b><a href="adoption.html">Real projects</a><a href="offering.html">The offering</a></div><div><b>Start</b><a href="start.html">First steps</a><a href="book.html">The book</a></div></nav>
     </div>
     <div>
-      <div class="h">The house</div>
+      <div class="h">Go further</div>
       <ul>
         <li><a href="https://mayouni.github.io/ayouni/books/aicha/en/index.html">The book, at AYOUNI Press</a></li>
         <li><a href="https://mayouni.github.io/ayouni/offer/">Working with the author</a></li>
