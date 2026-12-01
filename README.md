@@ -2,9 +2,9 @@
 
 The site of Aicha, the governed AI agent of the Softanza platform: https://mayouni.github.io/aicha-site/
 
-Aicha is one small program and one folder of text. A house writes what it knows as sentences of three parts. The
-program compiles them into a graph and computes each answer, with the file and the line of every fact. It writes
-nothing before a person says yes, and it runs on the house's own machine.
+Aicha is one small program and one folder of text. An organisation writes what it knows as sentences of three parts.
+The program compiles them into a graph and computes each answer, with the file and the line of every fact. It writes
+nothing before a person says yes, and it runs on the organisation's own computer.
 
 ## What is here
 

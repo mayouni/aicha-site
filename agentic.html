@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aicha as an enabler of agentic systems</title>
-<meta name="description" content="In a system of agents, Aicha answers other programs with data, each fact with its place and its source, starts no act on a program&#x27;s word, and declares everything a fleet reads before it lets an agent in.">
+<title>Aicha in a system of agents: the day it runs</title>
+<meta name="description" content="On the day a project runs, Aicha gives a program each fact with the file and the line where it is written, and starts no act at a program&#x27;s request; several folders answer behind one head, and the tools of Softanza deliver, watch and record a group of agents.">
 <meta name="prosa:subject" content="agent">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316120e'/%3E%3Crect x='4' y='6' width='5' height='20' fill='%23b04e18'/%3E%3Crect x='13.5' y='6' width='5' height='20' fill='%23e0a12e'/%3E%3Crect x='23' y='6' width='5' height='20' fill='%230e6b78'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/ArchivoBlack-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -25,55 +25,84 @@
 </header>
 <main id="main">
 <div class="page"><div class="wrap">
-    <div class="kicker">Agentic systems · the Softanza way</div>
+    <div class="kicker">Agentic systems · the day it runs</div>
     <h1 class="fact">
       <span class="s">The agent</span>
       <span class="r">proposes,</span>
       <span class="o">a person commits</span>
     </h1>
-    <p class="sub">An agent in a system of agents has to be safe by where it stands, and Aicha stands where it can commit nothing alone. It answers other programs with data: each fact, its place and its source. It starts no act on a program's word. And its folder declares everything a fleet reads before it lets an agent in.</p>
+    <p class="sub">Inside an application, an AI agent is safe when it changes nothing alone. To commit is to make a change that stays, such as a price written or a payment sent, and with Aicha that step belongs to a person. A project meets AI on two days: the day when it is built, and the day when it runs. This page is about the second day. On its own, Aicha gives a program each fact with the file and the line where it is written, and it answers a program without changing what it knows. With Softanza, which is a set of tools for building software, a group of agents is delivered, watched and recorded.</p>
     
 </div></div>
 <section>
 <div class="wrap rise">
 <div class="no">01</div>
-<h2 id="the-answer-as-data">The answer as data</h2>
+<h2 id="three-ways-into-a-product">Three ways into a product</h2>
 
-<div class="cols">
-  <div class="prose">
-    <p class="lead">A program that asks an agent wants more than a sentence. One command answers a question as one line of data.</p>
-    <p>The line holds who answers, the step that answered, the sentence, and under <code>why</code> each fact the answer rests on: its three parts, its file and line, and its source. A program can show the sentence to a person and pass the fact on, whole, to the next program. However long the chain, its last link can still print where the answer is written.</p>
-    <p>A person and a program are told the same thing: one function of the program answers both.</p>
-  </div>
-  <div><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/amina &quot;What does millet cake cost?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Aicha&quot;,&quot;step&quot;:&quot;knowledge&quot;,&quot;words&quot;:&quot;Millet cake costs 250 francs.&quot;,&quot;short&quot;:&quot;Millet cake costs 250 francs.&quot;,&quot;written&quot;:[],&quot;input&quot;:&quot;&quot;,&quot;offer&quot;:[],&quot;change&quot;:[],&quot;undo&quot;:false,&quot;sheet&quot;:[],&quot;why&quot;:[{&quot;fact&quot;:&quot;millet cake | costs | 250 francs&quot;,&quot;where&quot;:&quot;knowledge/bakery.zknw, line 18&quot;,&quot;source&quot;:&quot;Amina&#x27;s price board&quot;}],&quot;passage&quot;:{},&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
-</div>
+<p class="lead">An Aicha agent is one folder of text files. It holds the facts that an organisation knows, one on each line, and the rules of its owner, who is the person or the organisation that wrote the folder.</p>
+<p>A product is the application that this organisation offers to its users. It is written in the programming language that its team chose, and Aicha asks nothing of that language.</p>
+<div class="table"><table><thead><tr><th>The way in</th><th>What your team does</th><th>When to choose it</th></tr></thead><tbody><tr><th class="one">A command</th><td>Your program runs one command with a question, and it reads one line.</td><td>For a short program, or for a first trial.</td></tr><tr><th class="one">A page</th><td>One command makes the agent give a chat page, at an address that only this computer opens, and your application opens that page in a web browser.</td><td>When you want a conversation, typed or spoken, and no screen to build.</td></tr><tr><th class="one">A service</th><td>The same command stays running, started with a secret key that the organisation chose. Your product sends each question to the address of that command, with the key, and it receives the same line as the first way.</td><td>When your product has its own screens, and the agent answers behind them.</td></tr></tbody></table></div>
 </div>
 </section>
 <section class="alt">
 <div class="wrap rise">
 <div class="no">02</div>
-<h2 id="a-refusal-a-program-can-act-on">A refusal a program can act on</h2>
+<h2 id="one-line-of-data">One line of data</h2>
 
 <div class="cols">
   <div class="prose">
-    <p class="lead">A refusal is a line of the same form, with exit code 1 and a step that says which refusal it is.</p>
-    <p><code>outside</code> means: I do not know this, ask another agent. <code>not-mine</code> means: my owner decided that I do not do this. The first is routed elsewhere. The second is a person's decision, to be respected and reported.</p>
-    <p>The line also lists the words of the question that the agent did not read, so that a caller knows when it was understood in part.</p>
+    <p class="lead">A program that asks an agent needs more than a sentence. The command <code>data</code> answers a question as one line of data.</p>
+    <p>The line gives the name of the agent, the step, which is one word that says how the answer was made, and the sentence for a person. Under the label <code>why</code> it gives each fact that the answer rests on. A fact has three parts: a name, a relation and a value. Then come the file and the line where the fact is written, and its source, which is where the organisation took the fact from.</p>
+    <p>Each sign … in the line stands for labels that serve the chat page, and that are empty in this run. The last line, <code>exit</code>, gives the number that the command ended with: 0 for an answer.</p>
+    <p>In the second run, the question ends with the word "today". The agent answers with the same fact, the step becomes <code>partial</code>, and the label <code>notRead</code> holds the word that it did not read. So a program knows when only a part of its question was understood.</p>
+    <p>A program can show the sentence to a person and pass the fact to the next program, whole. The last program can still print where the answer is written. And a person and a program receive the same answer.</p>
   </div>
-  <div><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/market &quot;What is the weather tomorrow?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;outside&quot;,&quot;words&quot;:&quot;That is outside the &#x27;market&#x27; domain (I know 16 names and 8 relations).&quot;,&quot;short&quot;:&quot;That is outside the &#x27;market&#x27; domain (I know 16 names and 8 relations).&quot;,&quot;written&quot;:[],&quot;input&quot;:&quot;&quot;,&quot;offer&quot;:[],&quot;change&quot;:[],&quot;undo&quot;:false,&quot;sheet&quot;:[],&quot;why&quot;:[],&quot;passage&quot;:{},&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 1</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/softanza &quot;Can you write a program for me?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Aicha&quot;,&quot;step&quot;:&quot;not-mine&quot;,&quot;words&quot;:&quot;That is something I do not do: writes no program for a person.&quot;,&quot;short&quot;:&quot;That is something I do not do: writes no program for a person.&quot;,&quot;written&quot;:[],&quot;input&quot;:&quot;&quot;,&quot;offer&quot;:[],&quot;change&quot;:[],&quot;undo&quot;:false,&quot;sheet&quot;:[],&quot;why&quot;:[],&quot;passage&quot;:{},&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 1</span></span></pre></div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/amina &quot;What does millet cake cost?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Aicha&quot;,&quot;step&quot;:&quot;knowledge&quot;,&quot;words&quot;:&quot;Millet cake costs 250 francs.&quot;,…&quot;why&quot;:[{&quot;fact&quot;:&quot;millet cake | costs | 250 francs&quot;,&quot;where&quot;:&quot;knowledge/bakery.zknw, line 18&quot;,&quot;source&quot;:&quot;Amina&#x27;s price board&quot;}],…&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/amina &quot;What does millet cake cost today?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Aicha&quot;,&quot;step&quot;:&quot;partial&quot;,&quot;words&quot;:&quot;Millet cake costs 250 francs.&quot;,…&quot;why&quot;:[{&quot;fact&quot;:&quot;millet cake | costs | 250 francs&quot;,&quot;where&quot;:&quot;knowledge/bakery.zknw, line 18&quot;,&quot;source&quot;:&quot;Amina&#x27;s price board&quot;}],…&quot;notRead&quot;:[&quot;today&quot;]}</span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
 </div>
 </div>
 </section>
 <section>
 <div class="wrap rise">
 <div class="no">03</div>
-<h2 id="no-act-on-a-program-s-word">No act on a program's word</h2>
+<h2 id="a-refusal-that-a-program-can-use">A refusal that a program can use</h2>
 
 <div class="cols">
   <div class="prose">
-    <p class="lead">An act is done in a conversation, where the agent asks and waits for the yes. Every other way in gets an answer and no act.</p>
-    <p>Here a line that opens an act of the depot is put to a head that stands over several agents. The depot's agent recognises its act, does not begin it, and says where an act is done. A product that calls the agent as a service, with the organisation's key, is held to the same rule.</p>
-    <p>The author's rule for the agent is one sentence: it takes no action unless it asks for it and a person answers yes, or unless other agents were declared and authorised to do so.</p>
+    <p class="lead">When the agent has no answer, it says so in a line of the same form. The command ends with the number 1, and the step says which refusal it is.</p>
+    <p>In the first run, the agent of a market is asked about the weather. It answers that the subject is outside what it knows: its files hold 16 names and 8 relations, and the weather is none of them.</p>
+    <p>In the second run, the owner of the folder wrote in the agent's file that it writes no program for a person. The agent answers with the owner's sentence.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/market &quot;What is the weather tomorrow?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;outside&quot;,&quot;words&quot;:&quot;That is outside the &#x27;market&#x27; domain (I know 16 names and 8 relations).&quot;,…&quot;why&quot;:[],…&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 1</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha data samples/softanza &quot;Can you write a program for me?&quot;</span></span><span class="ln">{&quot;who&quot;:&quot;Aicha&quot;,&quot;step&quot;:&quot;not-mine&quot;,&quot;words&quot;:&quot;That is something I do not do: writes no program for a person.&quot;,…&quot;why&quot;:[],…&quot;notRead&quot;:[]}</span><span class="ln"><span class="dim">exit: 1</span></span></pre></div>
+</div>
+<div class="table"><table><thead><tr><th>The step</th><th>What the agent says</th><th>What your program does</th></tr></thead><tbody><tr><th class="one"><code>outside</code></th><td>I do not know this subject.</td><td>It sends the question to another agent, or to a person.</td></tr><tr><th class="one"><code>not-mine</code></th><td>My owner decided that I do not do this.</td><td>It respects the decision of that person, and it tells the user.</td></tr></tbody></table></div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">04</div>
+<h2 id="several-folders-one-head">Several folders, one head</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">The smallest group of agents is a few folders side by side. The command <code>among</code> puts one question to all of them. Each folder receives points for the names and the relations of the question that it knows, and the folder with the most points answers.</p>
+    <p>The part of Aicha that counts the points is called the head, and the first line of the run shows its count. The six folders of the run are a bakery, a depot of building materials, a market in English and in French, an agent that answers about the Softanza library, and a folder named <code>broken</code>, which holds faults on purpose. The Softanza library is a collection of ready-made pieces of program. A folder with a fault receives no question, so the head prints <code>refused</code> in the place of its points.</p>
+    <p>The head uses no AI model, it has no knowledge of its own, and it changes nothing. A golden question is a question written in advance in a folder, with the answer that it must get. Of the 24 golden questions of these folders, the head sent 23 to the folder that holds the question, in 277 milliseconds for all of them. In a second test, with four other folders written in four languages, it sent 25 of 25.</p>
+    <p>Every exchange is written in the folder that answered, with the hour, the agent and the step, and every fact that the agent wrote keeps the name of the person who said it. A second person can verify that record.</p>
+  </div>
+  <div><pre class="term"><span class="ln"><span class="dim">$ aicha among samples &quot;How much is white paint?&quot;</span></span><span class="ln">head: amina 0, broken refused, depot 5, marche 0, market 2, softanza 0  -&gt;  depot</span><span class="ln">Awa · depot</span><span class="ln">Q: How much is white paint?</span><span class="ln">A: White paint costs 9000 francs a tin.</span><span class="ln">why:</span><span class="ln">  - white paint | costs | 9000 francs a tin   (knowledge/depot.zknw, line 24)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">05</div>
+<h2 id="no-act-at-a-program-s-request">No act at a program's request</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">An act is something that the agent does and that changes what it knows, such as counting a stock. An act is done in a conversation, where the agent asks and waits for the yes of a person.</p>
+    <p>Every other way in gets an answer, and it starts no act. In the run beside this text, a line that begins an act of the depot is put to the six folders. The head sends it to the depot. The depot's agent recognises its act, begins nothing, and says where an act is done. A product that calls the agent as a service, with the key of the organisation, meets the same rule.</p>
+    <p>The rule of this agent is one sentence: Aicha performs an act only when it asked and a person answered yes.</p>
   </div>
   <div><pre class="term"><span class="ln"><span class="dim">$ aicha among samples &quot;count the stock&quot;</span></span><span class="ln">head: amina 0, broken refused, depot 4, marche 0, market 0, softanza 0  -&gt;  depot</span><span class="ln">Awa · depot</span><span class="ln">This line starts one of the agent&#x27;s acts (count the stock). An act is done in a conversation, where the agent asks and waits for the yes: aicha talk samples/depot</span><span class="ln"><span class="dim">step: act</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
 </div>
@@ -81,43 +110,29 @@
 </section>
 <section class="night">
 <div class="wrap rise">
-<div class="no">04</div>
+<div class="no">06</div>
 <h2 id="the-agent-proposes-it-does-not-commit">The agent proposes. It does not commit.</h2>
 
 <div class="cols wide-right">
   <div class="prose">
-    <p class="lead">That sentence is Softanza's agentic paradigm. The safety of a system of agents is in what stands around the agents.</p>
-    <p>Four mechanisms stand there, and each is in an Aicha folder at the size of a folder. Measured in the library on 1 October 2026: an agent proposed a plan of 610 operations on a folder of 610 files; none was committed, and the folder still held its 610 files.</p>
+    <p class="lead">This sentence is the rule of Softanza for systems of agents. The safety of a group of agents is in what is placed around each agent.</p>
+    <p>The Softanza library places four protections there, each one a program. The table says what each protection is in the library, and what an Aicha folder does for the same purpose, with no tool of Softanza. The library's own measure of 1 October 2026: an agent proposed a plan of 610 operations on a folder of 610 files. No operation was committed, and the folder still contained its 610 files.</p>
   </div>
-  <div><div class="table"><table><thead><tr><th>Around an agent</th><th>In an Aicha folder</th></tr></thead><tbody><tr><th>A grammar constrains what the agent can say</th><td>The lexicon and the dialogues: what a person can ask, and the only acts that exist</td></tr><tr><th>A workbench rehearses the act on a twin</th><td>The act said back whole, as the facts it would write, before anything is written</td></tr><tr><th>A court judges scope and reversibility</th><td>The check: an agent that does not say what it covers is refused, and so is an act that no file declares</td></tr><tr><th>A governed actor commits</th><td>The person's yes, and the way back</td></tr></tbody></table></div></div>
+  <div><div class="table"><table><thead><tr><th>Around an agent, in the Softanza library</th><th>In an Aicha folder</th></tr></thead><tbody><tr><th>A grammar. The agent speaks a language that is written in advance in a file, and it cannot say a sentence outside that language.</th><td>The folder lists the words that people use, and the acts that the agent may do. The agent does no other act.</td></tr><tr><th>A workbench. Every change is first made on a copy, and what leaves the copy is a plan that a person can read.</th><td>Before it writes, the agent says the whole act back, as the facts that it would write.</td></tr><tr><th>A court. A program judges the plan: what it touches, and whether each step can be undone.</th><td>The command <code>check</code> reads the folder before the agent answers anyone. It refuses an agent whose file does not say what the agent answers about, and an act that no file allows.</td></tr><tr><th>A governed actor. A person, or a program that a person chose, commits the plan.</th><td>A person says yes before anything is written, and a person can take the act back.</td></tr></tbody></table></div></div>
 </div>
 </div>
 </section>
 <section>
 <div class="wrap rise">
-<div class="no">05</div>
-<h2 id="several-agents-one-head">Several agents, one head</h2>
+<div class="no">07</div>
+<h2 id="from-folders-to-the-foundry">From folders to the Foundry</h2>
 
-<div class="cols">
-  <div class="prose">
-    <p class="lead">The smallest fleet is several folders behind one head. A line arrives, each folder reads it with its own language, and the head sends it to the folder that reads the most of it.</p>
-    <p>The head holds no knowledge of its own and starts no act. On 24 golden questions of 6 folders it sent 23 to the right folder, in 277 milliseconds for the whole sitting; on the campaign's four folders, 25 of 25.</p>
-    <p>Every exchange is written to the answering folder, with the hour, the agent and the step, and every written fact keeps who said it. That is the record a second person verifies.</p>
-  </div>
-  <div><pre class="term"><span class="ln"><span class="dim">$ aicha among samples &quot;How much is white paint?&quot;</span></span><span class="ln">head: amina 0, broken refused, depot 5, marche 0, market 2, softanza 0  -&gt;  depot</span><span class="ln">Awa · depot</span><span class="ln">Q: How much is white paint?</span><span class="ln">A: White paint costs 9000 francs a tin.</span><span class="ln">why:</span><span class="ln">  - white paint | costs | 9000 francs a tin   (knowledge/depot.zknw, line 24)</span><span class="ln"><span class="dim">step: knowledge</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre><pre class="term"><span class="ln"><span class="dim">$ aicha check samples/market</span></span><span class="ln">Aicha folder: samples/market</span><span class="ln">  aicha.zpia     accepted  market-guide, kind pi, refuses 3 things</span><span class="ln"><span class="dim">…</span></span><span class="ln">  skills/        accepted  files: 1, acts declared: 1</span><span class="ln"><span class="dim">…</span></span><span class="ln">  dialogues/     accepted  acts: 1</span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="ok">The folder is accepted.</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre></div>
-</div>
-</div>
-</section>
-<section class="alt">
-<div class="wrap rise">
-<div class="no">06</div>
-<h2 id="from-one-folder-to-a-fleet">From one folder to a fleet</h2>
-
+<p class="lead">Folders side by side are enough for a shop, a school or a small company. When a group of agents grows, and when more depends on it, the tools of Softanza are added.</p>
 <div class="tiles">
-  <div class="tile terra"><span class="tag">The unit</span><h3>A governed agent in one folder</h3><p>Declared in a file, judged by a check, recorded at every exchange, and committing nothing alone. This is what a system is built from.</p></div>
-  <div class="tile indigo"><span class="tag">Delivery · Softanza Foundry</span><h3>A signed pack, a supervised fleet</h3><p>The Foundry delivers an agentic solution as a signed pack, rehearsed before it runs, deployed as a supervised fleet, with a verifiable record of every run. A pack declares its level of autonomy, from manual to autonomous. Its guards: 267 of 267, read on 29 November 2026.</p></div>
-  <div class="tile teal"><span class="tag">Building · Takamba</span><h3>An ensemble that builds</h3><p>The harness under which Softanza itself is built: many working sessions on one body of work, every handover on the record. Aicha was made at one desk of it.</p></div>
-  <div class="tile plum"><span class="tag">The design</span><h3>The second yes</h3><p>An Aicha folder delivered as a pack, its acts rehearsed as plans, and a second agent declared by name to give the yes for the acts it may confirm.</p></div>
+  <div class="tile terra"><span class="tag">On its own</span><h3>Folders behind one head</h3><p>Each agent is one folder: described in a file, checked by a command, recorded at every exchange, and committing nothing alone. A group of agents is made of such folders.</p></div>
+  <div class="tile indigo"><span class="tag">Delivery · the Foundry</span><h3>A signed pack, watched agents</h3><p>The Foundry is the tool of Softanza that delivers a group of agents as one signed folder, named a pack. A signature is a mark that shows who made the folder, and that no file changed since. The Foundry tries the pack before it works, watches its agents while they work, and keeps a record of every run that a second person can verify. Its 267 tests all passed, in its record as it stood on 29 November 2026.</p></div>
+  <div class="tile teal"><span class="tag">Hosting · Harobanda</span><h3>A whole computer in one file</h3><p>Harobanda is the tool of Softanza that describes a whole computer in one short file: what it contains, and what it may do. The computer on which an agent runs is described in this way, and a program reads the file and judges it.</p></div>
+  <div class="tile plum"><span class="tag">Designed</span><h3>The second yes</h3><p>This step is designed, and its plan is written. The program that you download today holds the first yes, which is the yes of a person. In the plan, the owner of a folder writes in it the name of a second agent, and the acts that this agent may confirm. So a person decided in advance, and in writing, who says yes to what.</p></div>
 </div>
 <div class="actions"><a class="btn go" href="start.html">Download and try it</a><a class="btn" href="evidence.html">See the measures</a></div>
 </div>
