@@ -21,7 +21,7 @@
     <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="conversation.html" aria-current="true">How</a><a href="coding.html">Build</a><a href="adoption.html">Adoption</a><a href="start.html">Start</a></nav>
     <a class="btn go" href="start.html">Download</a>
   </div>
-  <nav class="band" aria-label="The pages of this part"><div class="wrap"><a href="conversation.html" aria-current="page">The conversation</a><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div></nav>
+  <nav class="band" aria-label="The pages of this part"><div class="wrap"><a href="conversation.html" aria-current="page">The conversation</a><a href="voice.html">The voice</a><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div></nav>
 </header>
 <main id="main">
 <div class="page"><div class="wrap">
@@ -149,6 +149,15 @@
 <section class="alt">
 <div class="wrap rise">
 <div class="no">08</div>
+<h2 id="the-voice-in-every-setting">The voice in every setting</h2>
+
+<p class="lead">The voice and the hand are two ways into one conversation, in every setting: with the application closed, over the map, in the conversation, on the road, and when a person changes from one to the other in the middle of a task.</p>
+<div class="actions"><a class="btn go" href="voice.html">See the voice in every setting</a></div>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">09</div>
 <h2 id="what-the-program-of-this-site-gives-a-product">What the program of this site gives a product</h2>
 
 <div class="cols">
@@ -159,9 +168,9 @@
   </div>
   <div class="phones one"><figure><a class="zoom" href="img/conversation-program.webp" title="Enlarge the picture"><img src="img/conversation-program.webp" width="560" height="1149" loading="lazy" alt="The chat page of the program on a phone. The agent asked What is its price, with a field under the question. The person sent 350 francs a kilo. The agent says the act back, shows a card What I will write with two facts, and the buttons Write it, Leave it, Change product, Change stall, Change price."></a><figcaption>The program's own page: a field under the question, the act said back, the facts that a yes will write.</figcaption></figure></div>
 </div>
-<pre class="term"><span class="ln"><span class="dim">$ aicha turns samples/market as Fatouma</span></span><span class="ln"><span class="dim">&gt; note a price</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;dialogue&quot;,&quot;words&quot;:&quot;Which product? (&#x27;ginger&#x27;, &#x27;dried pepper&#x27; and &#x27;indigo cloth&#x27;)&quot;,&quot;short&quot;:&quot;Which product?&quot;,…&quot;input&quot;:&quot;choice&quot;,&quot;offer&quot;:[&quot;ginger&quot;,&quot;dried pepper&quot;,&quot;indigo cloth&quot;],…}</span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre>
+<pre class="term"><span class="ln"><span class="dim">$ aicha turns samples/market as Fatouma</span></span><span class="ln"><span class="dim">&gt; note a price</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;dialogue&quot;,&quot;words&quot;:&quot;Which product? (&#x27;ginger&#x27;, &#x27;dried pepper&#x27; and &#x27;indigo cloth&#x27;)&quot;,&quot;short&quot;:&quot;Which product?&quot;,&quot;spoken&quot;:&quot;Which product? Ginger, dried pepper or indigo cloth.&quot;,…&quot;input&quot;:&quot;choice&quot;,&quot;offer&quot;:[&quot;ginger&quot;,&quot;dried pepper&quot;,&quot;indigo cloth&quot;],…}</span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre>
 <p>The person touches "ginger", and the agent asks for the stall in the same way. Then the person touches "the spice stall", and types a price.</p>
-<pre class="term"><span class="ln"><span class="dim">$ aicha turns samples/market as Fatouma</span></span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="dim">&gt; the spice stall</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;dialogue&quot;,&quot;words&quot;:&quot;What is its price?&quot;,&quot;short&quot;:&quot;What is its price?&quot;,…&quot;input&quot;:&quot;amount&quot;,…}</span><span class="ln"><span class="dim">&gt; 350 francs a kilo</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;confirm&quot;,&quot;words&quot;:&quot;I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it? (yes, no, or change and the part to change)&quot;,&quot;short&quot;:&quot;I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it?&quot;,…&quot;input&quot;:&quot;yes&quot;,…&quot;change&quot;:[&quot;product&quot;,&quot;stall&quot;,&quot;price&quot;],…&quot;sheet&quot;:[{&quot;subject&quot;:&quot;ginger&quot;,&quot;relation&quot;:&quot;costs&quot;,&quot;object&quot;:&quot;350 francs a kilo&quot;,&quot;replaces&quot;:&quot;&quot;},{&quot;subject&quot;:&quot;ginger&quot;,&quot;relation&quot;:&quot;is sold at&quot;,&quot;object&quot;:&quot;the spice stall&quot;,&quot;replaces&quot;:&quot;&quot;}],…}</span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre>
+<pre class="term"><span class="ln"><span class="dim">$ aicha turns samples/market as Fatouma</span></span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="dim">&gt; the spice stall</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;dialogue&quot;,&quot;words&quot;:&quot;What is its price?&quot;,&quot;short&quot;:&quot;What is its price?&quot;,&quot;spoken&quot;:&quot;What is its price?&quot;,…&quot;input&quot;:&quot;amount&quot;,…}</span><span class="ln"><span class="dim">&gt; 350 francs a kilo</span></span><span class="ln">{&quot;who&quot;:&quot;Kadi&quot;,&quot;step&quot;:&quot;confirm&quot;,&quot;words&quot;:&quot;I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it? (yes, no, or change and the part to change)&quot;,&quot;short&quot;:&quot;I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it?&quot;,&quot;spoken&quot;:&quot;I note that ginger costs 350 francs a kilo at the spice stall. Shall I write it? Yes, or no?&quot;,…&quot;input&quot;:&quot;yes&quot;,…&quot;change&quot;:[&quot;product&quot;,&quot;stall&quot;,&quot;price&quot;],…&quot;sheet&quot;:[{&quot;subject&quot;:&quot;ginger&quot;,&quot;relation&quot;:&quot;costs&quot;,&quot;object&quot;:&quot;350 francs a kilo&quot;,&quot;replaces&quot;:&quot;&quot;},{&quot;subject&quot;:&quot;ginger&quot;,&quot;relation&quot;:&quot;is sold at&quot;,&quot;object&quot;:&quot;the spice stall&quot;,&quot;replaces&quot;:&quot;&quot;}],…}</span><span class="ln"><span class="dim">…</span></span><span class="ln"><span class="dim">exit: 0</span></span></pre>
 <p class="recorded">The command <code>turns</code> opens the same conversation as the page, and it prints each answer as the line of data. In a line, a label is the word before a colon, and the sign … stands for the labels that hold nothing at that turn.</p>
 <div class="prose">
   <p>In the first line, the label <code>input</code> holds the word <code>choice</code>, which says that the agent waits for one of several names, and the label <code>offer</code> holds the three names that it accepts. The label <code>words</code> holds the whole question with the names, for a place that shows text alone. The label <code>short</code> holds the question without them, for a page that draws them as buttons.</p>
@@ -171,9 +180,9 @@
 <p>A product that has its own screens reads the same line, and draws it in its own way: the <a href="agentic.html">page on agentic systems</a> shows the three ways for a program to ask the agent.</p>
 </div>
 </section>
-<section>
+<section class="alt">
 <div class="wrap rise">
-<div class="no">09</div>
+<div class="no">10</div>
 <h2 id="in-marbooha-in-the-program-and-in-the-design">In Marbooha, in the program, and in the design</h2>
 
 <p class="lead">Marbooha's assistant and the program of this site are two programs. This table keeps apart what each one does today, and what is designed for the program: a part that is designed has its plan written, and it comes after the program of today.</p>
@@ -192,7 +201,7 @@
     </div>
     <div>
       <div class="h">The site</div>
-      <nav class="map" aria-label="The site, part by part"><div><b>Why</b><a href="why.html">The problems</a><a href="alternative.html">The alternative</a><a href="research.html">The research</a></div><div><b>How</b><a href="conversation.html">The conversation</a><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div><div><b>Build</b><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a></div><div><b>Adoption</b><a href="adoption.html">Real projects</a><a href="offering.html">The offering</a></div><div><b>Start</b><a href="start.html">First steps</a><a href="book.html">The book</a></div></nav>
+      <nav class="map" aria-label="The site, part by part"><div><b>Why</b><a href="why.html">The problems</a><a href="alternative.html">The alternative</a><a href="research.html">The research</a></div><div><b>How</b><a href="conversation.html">The conversation</a><a href="voice.html">The voice</a><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div><div><b>Build</b><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a></div><div><b>Adoption</b><a href="adoption.html">Real projects</a><a href="offering.html">The offering</a></div><div><b>Start</b><a href="start.html">First steps</a><a href="book.html">The book</a></div></nav>
     </div>
     <div>
       <div class="h">Go further</div>

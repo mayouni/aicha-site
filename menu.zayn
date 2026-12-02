@@ -19,9 +19,10 @@ DEFINE NAV_GRAPH research (LABEL "The research", TARGET research)
 DEFINE NAV_GRAPH conversation_part (
   LABEL "How",
   TARGET conversation,
-  ENTRIES [conversation, how, intelligence, evidence]
+  ENTRIES [conversation, voice, how, intelligence, evidence]
 )
 DEFINE NAV_GRAPH conversation (LABEL "The conversation", TARGET conversation)
+DEFINE NAV_GRAPH voice (LABEL "The voice", TARGET voice)
 DEFINE NAV_GRAPH how (LABEL "The mechanism", TARGET how)
 DEFINE NAV_GRAPH intelligence (LABEL "Intelligence", TARGET intelligence)
 DEFINE NAV_GRAPH evidence (LABEL "Evidence", TARGET evidence)
