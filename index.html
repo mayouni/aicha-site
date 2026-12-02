@@ -18,7 +18,7 @@
   <div class="wrap">
     <a class="brand" href="index.html" aria-current="page">Aicha <small>a Softanza agent</small></a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="how.html">How</a><a href="coding.html">Build</a><a href="adoption.html">Adoption</a><a href="start.html">Start</a></nav>
+    <nav class="menu" id="menu" aria-label="Main menu"><a href="why.html">Why</a><a href="conversation.html">How</a><a href="coding.html">Build</a><a href="adoption.html">Adoption</a><a href="start.html">Start</a></nav>
     <a class="btn go" href="start.html">Download</a>
   </div>
 </header>
@@ -115,7 +115,7 @@
 <span class="t me">&gt; the spice stall</span>
 <span class="t">Kadi: What is its price?</span>
 <span class="t me">&gt; 300 francs a bag</span>
-<span class="t">Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and what)</span>
+<span class="t">Kadi: I note that ginger costs 300 francs a bag at the spice stall. Shall I write it? (yes, no, or change and the part to change)</span>
 <div class="pick" role="group" aria-label="Answer the agent"><button type="button" data-pick="yes" aria-pressed="false">yes</button><button type="button" data-pick="no" aria-pressed="false">no</button><span class="fine">Choose: both endings were recorded.</span></div>
 <div data-ending="yes" hidden><span class="t me">&gt; yes</span><span class="t wrote">Kadi: Written: ginger | costs | 300 francs a bag (memory/told.zknw). Written: ginger | is-sold-at | the spice stall (memory/told.zknw).</span><span class="t me">$ aicha ask samples/market &quot;How much is ginger?&quot;</span><span class="t">A: Ginger costs 300 francs a bag.</span><span class="t">  - ginger | costs | 300 francs a bag   (memory/told.zknw, line 6; source: told by Fatouma, the day and the hour)</span></div>
 <div data-ending="no" hidden><span class="t me">&gt; no</span><span class="t">Kadi: Nothing is written.</span><span class="t me">$ aicha ask samples/market &quot;How much is ginger?&quot;</span><span class="t">A: I know &#x27;ginger&#x27;, and I have no fact that answers this.</span></div>
@@ -126,6 +126,24 @@
 <section>
 <div class="wrap rise">
 <div class="no">05</div>
+<h2 id="the-conversation-is-the-interface">The conversation is the interface</h2>
+
+<div class="cols">
+  <div class="prose">
+    <p class="lead">A person can do their whole work in a conversation with an assistant. In Marbooha, an application for sales representatives, the assistant asks with a list to touch, a slider or a field, and its buttons finish the work.</p>
+    <p>The program of this site took its rules of conversation from that assistant: its page draws the choices as buttons, a field under a question for an amount, and the act said back as a card before it is written.</p>
+    <div class="actions"><a class="btn go" href="conversation.html">See the conversation</a></div>
+  </div>
+  <div class="phones two">
+    <figure><a class="zoom" href="img/conversation-amount.webp" title="Enlarge the picture"><img src="img/conversation-amount.webp" width="560" height="1149" loading="lazy" alt="A chat screen of Marbooha on a phone: the assistant asks what amount was ordered, and shows a slider, a field for the exact figure and a button Confirm."></a><figcaption>In Marbooha: an amount is asked with a slider.</figcaption></figure>
+    <figure><a class="zoom" href="img/conversation-program.webp" title="Enlarge the picture"><img src="img/conversation-program.webp" width="560" height="1149" loading="lazy" alt="The chat page of the program on a phone: a field under the question for a price, the act said back, a card of the facts that a yes will write, and the buttons."></a><figcaption>In the program of this site: the act said back, before the yes.</figcaption></figure>
+  </div>
+</div>
+</div>
+</section>
+<section class="alt">
+<div class="wrap rise">
+<div class="no">06</div>
 <h2 id="one-agent-three-audiences">One agent, three audiences</h2>
 
 <div class="tiles">
@@ -135,9 +153,9 @@
 </div>
 </div>
 </section>
-<section class="alt">
+<section>
 <div class="wrap rise">
-<div class="no">06</div>
+<div class="no">07</div>
 <h2 id="born-in-three-real-projects">Born in three real projects</h2>
 
 <p class="lead">Each rule of Aicha was first a constraint of a real project: a machine whose link can be cut, a person at the wheel, an organisation that accounts for every act.</p>
@@ -148,16 +166,16 @@
 </div>
 </div>
 </section>
-<section>
-<div class="wrap rise">
-<div class="no">07</div>
-<h2 id="measured-with-the-date">Measured, with the date</h2>
-<div class="stats three"><div class="stat"><b>1,054</b><span>assertions in 18 guards hold what the program does, word for word</span></div><div class="stat"><b>265<small> of 265</small></b><span>deliberate faults, each one small break of the program, were noticed by a guard</span></div><div class="stat"><b>49<small> of 49</small></b><span>golden questions of 9 folders are answered letter by letter</span></div><div class="stat"><b>14<small> of 14</small></b><span>lines named by a small model under a court, where the program alone named 2</span></div><div class="stat"><b>4</b><span>languages in one campaign of 105 lines, on 4 folders</span></div><div class="stat"><b>6.4<small> MB</small></b><span>is the whole runtime: one executable, on a laptop</span></div></div><p class="recorded">Read from the program's records on 29 November 2026, on one laptop with 32 GB of memory. <a href="evidence.html">Every measure at its size</a></p>
-</div>
-</section>
 <section class="alt">
 <div class="wrap rise">
 <div class="no">08</div>
+<h2 id="measured-with-the-date">Measured, with the date</h2>
+<div class="stats three"><div class="stat"><b>1,081</b><span>assertions in 18 guards hold what the program does, word for word</span></div><div class="stat"><b>275<small> of 275</small></b><span>deliberate faults, each one small break of the program, were noticed by a guard</span></div><div class="stat"><b>49<small> of 49</small></b><span>golden questions of 9 folders are answered letter by letter</span></div><div class="stat"><b>14<small> of 14</small></b><span>lines named by a small model under a court, where the program alone named 2</span></div><div class="stat"><b>4</b><span>languages in one campaign of 105 lines, on 4 folders</span></div><div class="stat"><b>6.4<small> MB</small></b><span>is the whole runtime: one executable, on a laptop</span></div></div><p class="recorded">Read from the program's records on 29 November 2026, on one laptop with 32 GB of memory. <a href="evidence.html">Every measure at its size</a></p>
+</div>
+</section>
+<section>
+<div class="wrap rise">
+<div class="no">09</div>
 <h2 id="start-with-one-download">Start with one download</h2>
 
 <div class="dl">
@@ -170,14 +188,14 @@
 </div>
 </div>
 </section>
-<section>
+<section class="alt">
 <div class="wrap rise">
-<div class="no">09</div>
+<div class="no">10</div>
 <h2 id="the-offering-and-the-book">The offering, and the book</h2>
 
 <div class="tiles">
   <a class="tile ochre" href="offering.html"><span class="tag">Offering</span><h3>Free to use. Work around it, for organisations.</h3><p>The agent and its book are free. Workshops and training, talks, consulting and the building of solutions are discussed case by case.</p><span class="more">The offering →</span></a>
-  <a class="tile plum" href="book.html"><span class="tag">Book</span><h3>Nine parts, thirty-three chapters, every conversation run.</h3><p>Programmatic Intelligence, the Domain Language Model and Wise Coding, from the first sentence of knowledge to a fleet of agents.</p><span class="more">The book →</span></a>
+  <a class="tile plum" href="book.html"><span class="tag">Book</span><h3>Nine parts, thirty-four chapters, every conversation run.</h3><p>Programmatic Intelligence, the Domain Language Model and Wise Coding, from the first sentence of knowledge to a fleet of agents.</p><span class="more">The book →</span></a>
 </div>
 </div>
 </section>
@@ -192,7 +210,7 @@
     </div>
     <div>
       <div class="h">The site</div>
-      <nav class="map" aria-label="The site, part by part"><div><b>Why</b><a href="why.html">The problems</a><a href="alternative.html">The alternative</a><a href="research.html">The research</a></div><div><b>How</b><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div><div><b>Build</b><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a></div><div><b>Adoption</b><a href="adoption.html">Real projects</a><a href="offering.html">The offering</a></div><div><b>Start</b><a href="start.html">First steps</a><a href="book.html">The book</a></div></nav>
+      <nav class="map" aria-label="The site, part by part"><div><b>Why</b><a href="why.html">The problems</a><a href="alternative.html">The alternative</a><a href="research.html">The research</a></div><div><b>How</b><a href="conversation.html">The conversation</a><a href="how.html">The mechanism</a><a href="intelligence.html">Intelligence</a><a href="evidence.html">Evidence</a></div><div><b>Build</b><a href="coding.html">Coding</a><a href="agentic.html">Agentic systems</a></div><div><b>Adoption</b><a href="adoption.html">Real projects</a><a href="offering.html">The offering</a></div><div><b>Start</b><a href="start.html">First steps</a><a href="book.html">The book</a></div></nav>
     </div>
     <div>
       <div class="h">Go further</div>

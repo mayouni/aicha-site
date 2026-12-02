@@ -4,7 +4,7 @@
 
 DEFINE NAV_GRAPH main_menu (
   SATISFIES [LOCATE],
-  ENTRIES [why_part, how_part, coding_part, adoption_part, start_part]
+  ENTRIES [why_part, conversation_part, coding_part, adoption_part, start_part]
 )
 
 DEFINE NAV_GRAPH why_part (
@@ -16,11 +16,12 @@ DEFINE NAV_GRAPH why (LABEL "The problems", TARGET why)
 DEFINE NAV_GRAPH alternative (LABEL "The alternative", TARGET alternative)
 DEFINE NAV_GRAPH research (LABEL "The research", TARGET research)
 
-DEFINE NAV_GRAPH how_part (
+DEFINE NAV_GRAPH conversation_part (
   LABEL "How",
-  TARGET how,
-  ENTRIES [how, intelligence, evidence]
+  TARGET conversation,
+  ENTRIES [conversation, how, intelligence, evidence]
 )
+DEFINE NAV_GRAPH conversation (LABEL "The conversation", TARGET conversation)
 DEFINE NAV_GRAPH how (LABEL "The mechanism", TARGET how)
 DEFINE NAV_GRAPH intelligence (LABEL "Intelligence", TARGET intelligence)
 DEFINE NAV_GRAPH evidence (LABEL "Evidence", TARGET evidence)

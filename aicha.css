@@ -173,6 +173,8 @@ a.tile .more, .tile a.more { font: 400 14.5px/1 var(--display); color: var(--ter
 .pic figcaption, .phones figcaption { font-size: 15.5px; line-height: 1.5; color: var(--ink2); margin-top: 16px; }
 .phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; margin: 8px 0 18px; }
 .phones.three { grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: 48px; }
+.phones.two { grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 40px; }
+.phones.one { grid-template-columns: minmax(0, 300px); justify-content: center; margin: 0; }
 .phones figure { margin: 0; }
 .pic.wide { margin: 34px 0 40px; }
 .pic.wide figcaption { font-size: 17.5px; line-height: 1.5; color: var(--ink); max-width: 96ch; margin-top: 20px; }
