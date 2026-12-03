@@ -32,7 +32,7 @@ DEFINE NAV_GRAPH coding_part (
   TARGET coding,
   ENTRIES [coding, agentic]
 )
-DEFINE NAV_GRAPH coding (LABEL "Coding", TARGET coding)
+DEFINE NAV_GRAPH coding (LABEL "Programming", TARGET coding)
 DEFINE NAV_GRAPH agentic (LABEL "Agentic systems", TARGET agentic)
 
 DEFINE NAV_GRAPH adoption_part (
